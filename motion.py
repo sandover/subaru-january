@@ -10,7 +10,7 @@ from images import digest
 rows={r['# visit']:r for r in csv.DictReader(open('coverage.csv'))}
 masks=json.loads(Path('masks.json').read_text())
 offset=np.array([(0,0)]+[(x,y) for x in range(-72,73,8) for y in range(-72,73,8) if np.hypot(x,y)>=24])
-def read(p,wide=False):
+def read(p,wide=False,forecast=None,headers=None):
     data={}
     with tarfile.open(p) as archive:
         for m in archive:
@@ -23,6 +23,10 @@ def read(p,wide=False):
                 if wide:
                     if np.linalg.norm(np.array(xy)-np.array(h[1].shape[::-1])/2)>50:continue
                 elif np.linalg.norm(np.array(xy)-masks[k]['pixel'])>.05:continue
+                if forecast is not None:
+                    wcs=WCS(h[1].header)
+                    xy=wcs.world_to_pixel_values(*forecast[k])
+                    headers[k]=wcs
                 allowed={'MP_DETECTED','MP_DETECTED_NEGATIVE'}
                 if r['utcobs'][:10]=='2015-01-17':allowed.add('MP_NOT_DEBLENDED')
                 bad=sum(1<<b for a,b in h[2].header.items() if a.startswith('MP_') and a not in allowed)
@@ -72,28 +76,29 @@ def test(d,keys,factor):
                 offset_ties_or_better=int((z[1:,0]>=z[0,0]).sum()),recovered=recovery,
                 fwhm_arcsec=w*.168*2.355,orders=z[0].tolist(),translated=z[1:,0].tolist(),
                 translations=offset[valid][1:].tolist())
-out={}
-for i,(name,p) in enumerate(zip(('16','17','19','20','21'),map(Path,sys.argv[1:6]),strict=True)):
-    assert digest(p)==json.loads(Path('images.json').read_text())[i]['sha256']
-    data=read(p)
-    keys=sorted(data)
-    groups={name:keys}
-    if name=='17':groups.update(early=keys[:3],late=keys[3:])
-    if name=='21':groups.update(additional=['19706','19720'])
-    for tag,subset in groups.items():
-        out[tag]=[test(data,subset,f) for f in (1.05,1.3)]
-        print(tag,[{k:v for k,v in r.items() if k not in ('translations','translated','orders','recovered')} for r in out[tag]])
-Path('motion.json').write_text(json.dumps(out,indent=2,allow_nan=False)+'\n')
+if __name__=='__main__':
+    out={}
+    for i,(name,p) in enumerate(zip(('16','17','19','20','21'),map(Path,sys.argv[1:6]),strict=True)):
+        assert digest(p)==json.loads(Path('images.json').read_text())[i]['sha256']
+        data=read(p)
+        keys=sorted(data)
+        groups={name:keys}
+        if name=='17':groups.update(early=keys[:3],late=keys[3:])
+        if name=='21':groups.update(additional=['19706','19720'])
+        for tag,subset in groups.items():
+            out[tag]=[test(data,subset,f) for f in (1.05,1.3)]
+            print(tag,[{k:v for k,v in r.items() if k not in ('translations','translated','orders','recovered')} for r in out[tag]])
+    Path('motion.json').write_text(json.dumps(out,indent=2,allow_nan=False)+'\n')
 
-offset=np.array([(0,0)]+[(x,y) for x in range(-216,217,8) for y in range(-216,217,8) if max(abs(x),abs(y))>100])
-outer={}
-for name,p in zip(('17','21'),map(Path,sys.argv[6:]),strict=True):
-    data=read(p,True)
-    keys=sorted(data)
-    assert keys==out[name][0]['keys']
-    groups={name:keys}
-    if name=='21':groups.update(additional=['19706','19720'])
-    if name=='17':groups.update(early=keys[:3],late=keys[3:])
-    for tag,subset in groups.items():
-        outer[tag]=dict(sha256=digest(p),tests=[test(data,subset,f) for f in (1.05,1.3)])
-Path('outer.json').write_text(json.dumps(outer,indent=2,allow_nan=False)+'\n')
+    offset=np.array([(0,0)]+[(x,y) for x in range(-216,217,8) for y in range(-216,217,8) if max(abs(x),abs(y))>100])
+    outer={}
+    for name,p in zip(('17','21'),map(Path,sys.argv[6:]),strict=True):
+        data=read(p,True)
+        keys=sorted(data)
+        assert keys==out[name][0]['keys']
+        groups={name:keys}
+        if name=='21':groups.update(additional=['19706','19720'])
+        if name=='17':groups.update(early=keys[:3],late=keys[3:])
+        for tag,subset in groups.items():
+            outer[tag]=dict(sha256=digest(p),tests=[test(data,subset,f) for f in (1.05,1.3)])
+    Path('outer.json').write_text(json.dumps(outer,indent=2,allow_nan=False)+'\n')

@@ -8,6 +8,8 @@ Could four labels in the Minor Planet Center’s records describe one small body
 
 ## What the images add
 
+The [test with each whole night omitted](HOLDOUT.md) found peaks within 0.6″ of all three January 16 and all four January 21 predictions. January 17, 19 and 20 each yielded only one such peak. The individual check uses residual images and leaves all of the original astrometry unchanged.
+
 **The [stationary sky fit](MOTION.md) favors motion on January 17.** The true order beat all 119 alternatives and 296 outer offsets. The additional January 21 pair is more sensitive to the choice of controls. Two of 1,573 outer offsets matched or beat it in that test.
 
 In the original template test, two more January 21 exposures support the path. I checked visits 19706 and 19720 at the positions predicted by the original 17 points. The moving path scores 5.71 local background scatters against 1.67 at the stationary midpoint. None of 120 nearby translated paths ranked as high. Both images extend the sequence on an existing night. I have left them out of the orbit. Five earlier images on January 17 carry blending flags. That night still needs an independent reduction.
