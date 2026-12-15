@@ -1,0 +1,129 @@
+{
+  "ssois-all.html": {
+    "http": 200,
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/ssosclf.pl",
+    "parameters": {
+      "params": {
+        "lang": "en",
+        "search": "orbel",
+        "epoch": "2457039.09970760",
+        "a": 313.80676098946657,
+        "e": 0.8960192547515751,
+        "i": 19.71306579634836,
+        "longi": 300.32358867977183,
+        "peri": 249.01391639162654,
+        "anom": 359.01704582174324,
+        "epoch1": "2015-01-01",
+        "epoch2": "2015-02-01",
+        "eellipse": 60,
+        "eunits": "arcseconds",
+        "extres": "no",
+        "xyres": "no"
+      }
+    },
+    "bytes": 653148
+  },
+  "ssois-cfht.html": {
+    "http": 200,
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/ssosclf.pl",
+    "parameters": {
+      "params": {
+        "lang": "en",
+        "search": "orbel",
+        "epoch": "2457039.09970760",
+        "a": 313.80676098946657,
+        "e": 0.8960192547515751,
+        "i": 19.71306579634836,
+        "longi": 300.32358867977183,
+        "peri": 249.01391639162654,
+        "anom": 359.01704582174324,
+        "epoch1": "2015-01-01",
+        "epoch2": "2015-02-01",
+        "eellipse": 60,
+        "eunits": "arcseconds",
+        "extres": "yes",
+        "xyres": "yes",
+        "telinst": "CFHT/MegaCam"
+      }
+    },
+    "bytes": 2500
+  },
+  "noirlab.json": {
+    "http": 200,
+    "url": "https://astroarchive.noirlab.edu/api/adv_search/find/?limit=5000",
+    "parameters": {
+      "json": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "caldat",
+          "DATE-OBS",
+          "instrument",
+          "proc_type",
+          "prod_type",
+          "proposal",
+          "ra_center",
+          "dec_center",
+          "exposure",
+          "ifilter",
+          "FWHM",
+          "EXPNUM",
+          "release_date"
+        ],
+        "search": [
+          [
+            "caldat",
+            "2015-01-01",
+            "2015-02-02"
+          ],
+          [
+            "ra_center",
+            147.0,
+            152.0
+          ],
+          [
+            "dec_center",
+            -1.0,
+            4.0
+          ],
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "prod_type",
+            "image"
+          ],
+          [
+            "proc_type",
+            "instcal"
+          ]
+        ]
+      }
+    },
+    "bytes": 356777
+  },
+  "mast.json": {
+    "http": 200,
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "parameters": {
+      "data": {
+        "request": "{\"service\": \"Mast.Caom.Filtered.Position\", \"params\": {\"columns\": \"*\", \"position\": \"149.45, 1.393, 0.4\", \"filters\": [{\"paramName\": \"obs_collection\", \"values\": [\"HST\"]}, {\"paramName\": \"t_min\", \"values\": [{\"min\": 57023, \"max\": 57054}]}]}, \"format\": \"json\", \"pagesize\": 1000, \"page\": 1}"
+      }
+    },
+    "bytes": 1550
+  },
+  "eso.csv": {
+    "http": 200,
+    "url": "https://archive.eso.org/tap_obs/sync",
+    "parameters": {
+      "params": {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 500 obs_id,dp_id,instrument_name,s_ra,s_dec,t_min,t_exptime,dataproduct_type FROM ivoa.ObsCore WHERE t_min BETWEEN 57023 AND 57054 AND s_ra BETWEEN 148 AND 151 AND s_dec BETWEEN 0 AND 3"
+      }
+    },
+    "bytes": 59215
+  }
+}

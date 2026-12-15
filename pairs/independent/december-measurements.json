@@ -1,0 +1,87 @@
+{
+  "sky": [
+    [
+      153.36641306599873,
+      -1.3469023455264129
+    ],
+    [
+      153.3378107715632,
+      -1.302892980403771
+    ],
+    [
+      153.35341548281727,
+      -1.3268478135886896
+    ]
+  ],
+  "index": [
+    {
+      "sky": [
+        153.36641306599873,
+        -1.3469023455264129
+      ],
+      "parameters": {
+        "POS": "153.36641307,-1.34690235",
+        "SIZE": ".016",
+        "VERB": "3",
+        "format": "json"
+      },
+      "matches": [],
+      "error": "HTTPSConnectionPool(host='astroarchive.noirlab.edu', port=443): Read timed out. (read timeout=18)"
+    },
+    {
+      "sky": [
+        153.3378107715632,
+        -1.302892980403771
+      ],
+      "parameters": {
+        "POS": "153.33781077,-1.30289298",
+        "SIZE": ".016",
+        "VERB": "3",
+        "format": "json"
+      },
+      "matches": [],
+      "error": "HTTPSConnectionPool(host='astroarchive.noirlab.edu', port=443): Read timed out. (read timeout=18)"
+    },
+    {
+      "sky": [
+        153.35341548281727,
+        -1.3268478135886896
+      ],
+      "url": "https://astroarchive.noirlab.edu/api/sia/vohdu?POS=153.35341548%2C-1.32684781&SIZE=.016&VERB=3&format=json",
+      "matches": [
+        {
+          "dec_center": -1.372761,
+          "hdu_idx": 20,
+          "ra_center": 153.4997,
+          "instrument": "decam",
+          "filesize": 313300800,
+          "archive_filename": "/net/archive/pipe/20161228/ct4m/2014B-0404/c4d_161229_072514_ooi_g_vx.fits.fz",
+          "proposal": "2014B-0404",
+          "telescope": "ct4m",
+          "file_updated": "2023-10-28 02:00:46.067993+00",
+          "proc_type": "instcal",
+          "file_dateobs": "2016-12-29 07:23:17.675034+00",
+          "md5sum": "6a8ea22adf71eece4f12000a5e6bf8dc",
+          "obs_type": "object",
+          "file_release_date": "2016-12-28",
+          "file_caldat": "2016-12-28",
+          "filter": "g DECam SDSS c0001 4720.0 1520.0",
+          "exposure": 133.0,
+          "url": "https://astroarchive.noirlab.edu/api/retrieve/6a8ea22adf71eece4f12000a5e6bf8dc/?hdus=0,20",
+          "original_filename": "/data_local/images/DTS/2014B-0404/DECam_00605062.fits.fz",
+          "prod_type": "image"
+        }
+      ]
+    }
+  ],
+  "pixels": [
+    {
+      "url": "https://astroarchive.noirlab.edu/api/retrieve/6a8ea22adf71eece4f12000a5e6bf8dc/?hdus=0,21",
+      "error": "HTTPSConnectionPool(host='astroarchive.noirlab.edu', port=443): Read timed out. (read timeout=19)"
+    },
+    {
+      "url": "https://astroarchive.noirlab.edu/api/retrieve/2856badaa6ba968d6d80168fe1c0a0b5/?hdus=0,21",
+      "error": "HTTPSConnectionPool(host='astroarchive.noirlab.edu', port=443): Read timed out. (read timeout=19)"
+    }
+  ]
+}

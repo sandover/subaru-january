@@ -1,0 +1,32 @@
+[
+  {
+    "expnum": 524692,
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/5d6ceb523aec2e341da9d9e4784b5dd1/?hdus=29",
+    "file": "5d6ceb523aec2e341da9d9e4784b5dd1-29.fits.fz"
+  },
+  {
+    "expnum": 524693,
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/0351e247bf256f363a3dd1d0ec33af2c/?hdus=29",
+    "file": "0351e247bf256f363a3dd1d0ec33af2c-29.fits.fz"
+  },
+  {
+    "expnum": 524694,
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/2533c56581ba53aacf6ffaa65aea5aa4/?hdus=29",
+    "file": "2533c56581ba53aacf6ffaa65aea5aa4-29.fits.fz"
+  },
+  {
+    "expnum": 524700,
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/df63bcf8083ffe20246022a0eb63a581/?hdus=29",
+    "error": "HTTPSConnectionPool(host='astroarchive.noirlab.edu', port=443): Read timed out. (read timeout=38)"
+  },
+  {
+    "expnum": 524701,
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/f9426328e38eafd49e2c1c71c3872e96/?hdus=29",
+    "error": "HTTPSConnectionPool(host='astroarchive.noirlab.edu', port=443): Read timed out. (read timeout=38)"
+  },
+  {
+    "expnum": 524702,
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/36e0577f54b81f88ba04753452da9345/?hdus=29",
+    "error": "HTTPSConnectionPool(host='astroarchive.noirlab.edu', port=443): Read timed out. (read timeout=38)"
+  }
+]

@@ -1,0 +1,19 @@
+# Source receipts
+
+The source-list query box was 149.393° < RA < 149.500° and 1.381° < Dec < 1.405°. This box includes all 17 submitted positions and their immediate surroundings. The measurements and matches sit in [audit.json](audit.json).
+
+| Service | Product and result |
+|---|---|
+| [NASA IRSA TAP](https://irsa.ipac.caltech.edu/TAP/sync) | COSMOS2020 Classic, table cosmos2020c, columns id, ra, dec, flag_hsc and hsc_g/i/z_mag_aper2. 689 rows. [Response](cosmos2020c.csv) |
+| [NASA IRSA TAP](https://irsa.ipac.caltech.edu/TAP/sync) | COSMOS2020 Farmer and COSMOS2015 tables cosmos2020f and cosmos2015. Both returned valid headers and no rows for the same box. [Farmer response](cosmos2020f.csv) · [COSMOS2015 response](cosmos2015.csv) |
+| [Legacy Survey DR10 viewer catalogue](https://www.legacysurvey.org/viewer/ls-dr10/cat.fits?ralo=149.393&rahi=149.500&declo=1.381&dechi=1.405) | 621 primary Tractor sources. Data Lab TAP reached its time limit on the same query. The Legacy Survey viewer supplied the table directly. [FITS response](legacy.fits.gz) |
+| [NASA IRSA Gaia DR3](https://irsa.ipac.caltech.edu/TAP/sync) | Table gaia_dr3_source, 11 sources in the box. [Response](gaia-dr3.csv) |
+| [Minor Planet Center isolated observations](https://minorplanetcenter.net/iau/ITF/itf.txt.gz) | Five target dates, same exact date field and bands, T09 and within 0.3°. Same compressed snapshot as the original link search, SHA-256 d45c020780f4dc6cd05d3f06a5ea70ddfb01b8bb82241ee79e7041a0772d4992. [Snapshot and date counts](../nearby/results.json) |
+| [Official HSC PDR3 cutout](https://hsc-release.mtk.nao.ac.jp/das_cutout/pdr3/cgi-bin/cutout?ra=149.49189&dec=1.38797&sw=8asec&sh=8asec&type=warp&filter=HSC-Z&rerun=pdr3_dud_rev) | HTTP 401 with HSC archive authentication request. [HSC data access policy](https://hsc-release.mtk.nao.ac.jp/doc/index.php/data-access__pdr3/) |
+| [SMOKA HSC search](https://smoka.nao.ac.jp/HSCsearch.jsp) | Connection refused on December 12, 2026. [Subsequent image check](../../IMAGES.md) |
+
+## Eduardo thesis and meeting abstracts
+
+- The NCU department lists Marielle Eduardo’s thesis under its 2020 graduating class. The repository dates the item January 20, 2021. Its English abstract reports 43 candidates over 2014–2019, apparent magnitudes 21.97–25.42, and colors for at least 32 TNOs and one Centaur. It describes changes near 0.4 magnitude and short observation sequences. Its totals and percentage for new objects do not agree numerically, so we use neither figure for identification. [NCU department](https://www.astro.ncu.edu.tw/people/alumni_e.php) · [NCU thesis metadata](https://ir.lib.ncu.edu.tw/handle/987654321/84897?locale=en-US)
+- The repository page lists one zero-kilobyte index link. The web service could read the indexed abstract but not the attachment. Direct requests to the repository and the replacement NCU ETD host failed name resolution. The public DNS test returned SERVFAIL and identified unresponsive NCU delegated name servers. The independent national Taiwan catalogue presented a CAPTCHA. An exact-title search and searches for both forms of the author name found no public full text or candidate table. [NCU attachment](https://ir.lib.ncu.edu.tw/bitstream/987654321/84897/1/index.html) · [New NCU ETD service announcement](https://www.lib.ncu.edu.tw/libboard/news_content.php?NewsID=7317) · [Taiwan national thesis search](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dwebmge)
+- The 2020 conference abstract states ten COSMOS candidates. The 2021 poster listing names the same research team but gives no positions or dates. The organizers canceled the 2021 meeting. Neither record supplies coordinates, identifiers, or visit logs adequate to compare the January object. [2020 ASROC abstract S3.11](https://asroc.org.tw/asroc2020/docu/asroc2020_program_book.pdf#page=34) · [2021 ASROC poster A4](https://asroc.org.tw/asroc2021/poster_e.php)

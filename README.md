@@ -6,6 +6,14 @@ Could four labels in the Minor Planet Center’s records describe one small body
 
 ![A westward trail over five nights and the error predicting each omitted night](trail.png)
 
+## What the images add
+
+**Two more Subaru exposures on January 21 support the same path.** I checked visits 19706 and 19720 at the positions predicted by the original 17 points. The moving path scores 5.71 local background scatters against 1.67 at the stationary midpoint. None of 120 nearby translated paths ranked as high. Both images extend the sequence on an existing night. I have left them out of the orbit. Five earlier images on January 17 carry blending flags. That night still needs an independent reduction.
+
+Neither January 27 nor November 18, 2014 passed the tests recorded before opening those images. November puts pressure on two specific predictions. A wider search still needs to account for the range of plausible orbits.
+
+[Subaru images and controls](IMAGES.md) · [How the search selected this trail](pairs/README.md) · [Earlier reports](pairs/prior/README.md) · [Chance matches](pairs/false-links/README.md)
+
 ## What the first and last nights tell us
 
 Fit just the five positions from January 16 and 21. On each intervening night the resulting path passes within 0.31 arcseconds RMS of the measurements. RMS measures the typical angular miss, giving larger errors more weight. The middle nights fell inside the time span used for the fit. All five nights influenced selection, so this checks consistency. A sixth night would be a stronger test.
@@ -22,9 +30,9 @@ Fitting all 17 gives 0.2394″ RMS and a nominal distance of 36.19 astronomical 
 
 ## How to challenge the link
 
-I searched groups of observations from the Subaru archive, allowing nights with as few as two positions separated by at least 15 minutes. A trial orbit from January 17, 19 and 21 led to the four January 20 positions. January 16 shared the January 21 label. Searching many combinations can turn up coincidences. I have no reliable false-match probability.
+I searched groups of observations from the Subaru archive, allowing nights with as few as two positions separated by at least 15 minutes. A trial orbit from January 17, 19 and 21 led to the four January 20 positions. January 16 shared the January 21 label. Searching many combinations can turn up coincidences. None of 14 comparison pairs predicted three intermediate nights. Only one pair had comparable sampling, so I have no reliable false-match probability.
 
-* **Check the images.** Remeasure the T09 exposures at the times in [the original records](january.mpc). Check for stationary sources that could pull the measured centers off the path. Keep the predicted coordinates hidden during measurement if possible.
+* **Check the images.** Remeasure the T09 exposures at the times in [the original records](january.mpc). Check for stationary sources that could pull the measured centers off the path, particularly on January 17. Keep the predicted coordinates hidden during measurement if possible.
 * **Check earlier reports.** The known object 2015 BS646 moves similarly, but [seven measurements](bs646.mpc) at identical Subaru times place it 735–745″ away. A [2020 conference abstract, S3.11](https://asroc.org.tw/asroc2020/docu/asroc2020_program_book.pdf#page=34) mentions ten COSMOS candidates without individual coordinates. Their identities remain a question.
 * **Seek another night.** Record a range of predictions before inspecting deeper exposures outside January 16–21. Check that artificial sources of similar brightness can be recovered before interpreting a missing detection.
 
@@ -37,6 +45,6 @@ python -m pip install -r requirements.txt
 python verify.py
 ```
 
-The script reads [MPC-format measurements](https://docs.minorplanetcenter.net/mpc-ops-docs/observations/mpc1992-format/) and [Subaru’s T09 observatory constants](site.txt). It computes the observer’s position with Astropy’s built-in ephemeris and Earth rotation, then fits bound heliocentric motion with several starting distances and equal weights. It uses a short-time approximation during optimization and integrates solar gravity with light travel time for the reported errors. The comparison uses tangent-plane separations. The script repeats the fits and the same-time comparison from saved positions. It does not repeat the catalog search, query live status or measure images.
+The script reads [MPC-format measurements](https://docs.minorplanetcenter.net/mpc-ops-docs/observations/mpc1992-format/) and [Subaru’s T09 observatory constants](site.txt). It computes the observer’s position with Astropy’s built-in ephemeris and Earth rotation, then fits bound heliocentric motion with several starting distances and equal weights. It uses a short-time approximation during optimization and integrates solar gravity with light travel time for the reported errors. The comparison uses tangent-plane separations. The [full replay guide](pairs/README.md) covers the other searches. This script repeats the fits and the same-time comparison from saved positions. It does not repeat the catalog search, query live status or measure images.
 
 The 17 lines come from the MPC isolated tracklet file, December 2026 snapshot, SHA-256 `d45c020780f4dc6cd05d3f06a5ea70ddfb01b8bb82241ee79e7041a0772d4992`. Retrieve the comparison observations as OBS80 for packed designation `_FB00Al` via the [MPC observations service](https://docs.minorplanetcenter.net/mpc-ops-docs/apis/get-obs/). Check the four labels with station T09 using [WAMO](https://docs.minorplanetcenter.net/mpc-ops-docs/apis/wamo/). The [MPC observatory list](https://minorplanetcenter.net/iau/lists/ObsCodes.html) supplies the site constants.

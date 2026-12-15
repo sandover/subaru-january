@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=156.9479713422343&dec=-3.6836337375329244&layer=ls-dr10&bands=i&pixscale=0.262&size=370",
+    "file": "2018-11-20-1-legacy.fits",
+    "bytes": 552960
+  },
+  {
+    "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=157.18619364000517&dec=-3.9155405821689437&layer=ls-dr10&bands=i&pixscale=0.262&size=370",
+    "file": "2018-11-24-0-legacy.fits",
+    "bytes": 552960
+  },
+  {
+    "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=156.97573488174197&dec=-3.726611554179064&layer=ls-dr10&bands=i&pixscale=0.262&size=370",
+    "file": "2018-11-24-1-legacy.fits",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=157.0892632694146&dec=-3.828489211264167&layer=ls-dr10&bands=i&pixscale=0.262&size=370",
+    "file": "2018-11-24-2-legacy.fits",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]

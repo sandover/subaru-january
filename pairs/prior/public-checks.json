@@ -1,0 +1,58 @@
+{
+  "public_ids": {
+    "coias": {
+      "records": 9367,
+      "matched_ids": []
+    },
+    "asteroid_connect": {
+      "distinct_ids": 10,
+      "matched_ids": []
+    }
+  },
+  "same_exposure_comparisons": [
+    {
+      "source_row": "     H443133 4C2015 01 16.59893 09 57 58.17 +01 23 16.6          25.0 z1     T09",
+      "published_row": "     _FB00Al 4C2015 01 16.59893 09 58 25.47 +01 12 54.7          25.1 z1     T09",
+      "separation_arcsec": 744.5557142404423
+    },
+    {
+      "source_row": "     H443133 4C2015 01 16.63309 09 57 58.04 +01 23 16.6          24.8 z1     T09",
+      "published_row": "     _FB00Al 4C2015 01 16.63309 09 58 25.31 +01 12 54.9          25.4 z1     T09",
+      "separation_arcsec": 744.1413379438113
+    },
+    {
+      "source_row": "     H474186 4C2015 01 17.38682 09 57 54.81 +01 23 21.1          24.4 i1     T09",
+      "published_row": "     _FB00Al 4C2015 01 17.38682 09 58 21.90 +01 12 59.1          25.9 i1     T09",
+      "separation_arcsec": 742.9124040712145
+    },
+    {
+      "source_row": "     H474186 4C2015 01 17.39144 09 57 54.78 +01 23 21.3          24.9 i1     T09",
+      "published_row": "     _FB00Al 4C2015 01 17.39144 09 58 21.88 +01 12 59.1          25.6 i1     T09",
+      "separation_arcsec": 743.1618536891069
+    },
+    {
+      "source_row": "     H474186 4C2015 01 17.39599 09 57 54.75 +01 23 21.1          24.6 i1     T09",
+      "published_row": "     _FB00Al 4C2015 01 17.39599 09 58 21.85 +01 12 59.1          25.4 i1     T09",
+      "separation_arcsec": 742.9944175437944
+    },
+    {
+      "source_row": "     H443133 4C2015 01 21.58392 09 57 36.14 +01 23 52.5          24.6 i1     T09",
+      "published_row": "     _FB00Al 4C2015 01 21.58392 09 58 02.11 +01 13 29.0          26.1 i1     T09",
+      "separation_arcsec": 735.1339084198609
+    },
+    {
+      "source_row": "     H443133 4C2015 01 21.60979 09 57 36.01 +01 23 52.9          24.8 i1     T09",
+      "published_row": "     _FB00Al 4C2015 01 21.60979 09 58 01.99 +01 13 29.3          26.9 i1     T09",
+      "separation_arcsec": 735.2981624311021
+    }
+  ],
+  "source_sha256": {
+    "coias.csv": "41b4ac98ed8d4796d6118daba8a1783463127e7447c2c50293dde11dc5063f2c",
+    "connect.html": "b17c96e4cc4cd3e871f6edfcec1bd019918e55e5317b0c178e7312dc99128845",
+    "credit.html": "0fdd7c4699c1e7ec23ee695258a9357e163206b91603324fb956719401d25360",
+    "terai.pdf": "6d729a9e63846fd7a299a898cc0b81606223617aaadf1c6828c3fb57b8a27fd7",
+    "chen.pdf": "3939a591e97707cd6e9c82807b5e987f866f7c311d09c7da1efd7357e504e2b2",
+    "asroc.pdf": "93cbc4aacecbe74f73213b5165e87dc8f4b7e00c5707a355e8ac9b7c35563184",
+    "tess.pdf": "abb2b008fb47bd978bca3f7a933667a845e53750b409f9a1f49f6698cb6f98a7"
+  }
+}

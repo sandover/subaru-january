@@ -1,0 +1,1418 @@
+{
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/?limit=5000",
+  "years": [
+    {
+      "year": 2016,
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "caldat",
+          "DATE-OBS",
+          "ra_center",
+          "dec_center",
+          "exposure",
+          "ifilter",
+          "EXPNUM",
+          "proposal",
+          "release_date"
+        ],
+        "search": [
+          [
+            "caldat",
+            "2016-01-01",
+            "2016-05-01"
+          ],
+          [
+            "ra_center",
+            148.17321800000002,
+            152.876711
+          ],
+          [
+            "dec_center",
+            -1.326662,
+            1.9859392000000002
+          ],
+          [
+            "exposure",
+            100,
+            5000
+          ],
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "instcal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ]
+        ]
+      },
+      "n": 20,
+      "matches": [
+        {
+          "release_date": "2017-08-30",
+          "exposure": 280.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524695,
+          "dec_center": 0.15344444444444444,
+          "DATE-OBS": "2016-03-09T02:46:22.251179",
+          "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+          "md5sum": "4b0e36a0bdf503706a958e9e33eac59c",
+          "ra_center": 149.69595833333332,
+          "archive_filename": "/net/archive/pipeline/Q20160315/DEC16A/20160308/c4d_160309_025152_ooi_i_v1.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 280.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524695,
+          "file:dec_center": 0.15344444444444444,
+          "file:DATE-OBS": "2016-03-09T02:46:22.251179",
+          "file:ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+          "file:md5sum": "4b0e36a0bdf503706a958e9e33eac59c",
+          "file:ra_center": 149.69595833333332,
+          "file:archive_filename": "/net/archive/pipeline/Q20160315/DEC16A/20160308/c4d_160309_025152_ooi_i_v1.fits.fz",
+          "radec": [
+            [
+              150.1968841,
+              0.2819238
+            ],
+            [
+              150.2140929,
+              0.2894658
+            ],
+            [
+              150.2047147,
+              0.2853413
+            ]
+          ],
+          "field_separations": [
+            0.5171380261145125,
+            0.5356895548851042,
+            0.5255739463190094
+          ]
+        },
+        {
+          "release_date": "2017-08-30",
+          "exposure": 280.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524696,
+          "dec_center": 0.1554722222222222,
+          "DATE-OBS": "2016-03-09T02:51:32.168197",
+          "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+          "md5sum": "be8ae46a3fb7d30fc0497320288405a1",
+          "ra_center": 149.69474999999997,
+          "archive_filename": "/net/archive/pipeline/Q20160315/DEC16A/20160308/c4d_160309_025702_ooi_i_v1.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 280.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524696,
+          "file:dec_center": 0.1554722222222222,
+          "file:DATE-OBS": "2016-03-09T02:51:32.168197",
+          "file:ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+          "file:md5sum": "be8ae46a3fb7d30fc0497320288405a1",
+          "file:ra_center": 149.69474999999997,
+          "file:archive_filename": "/net/archive/pipeline/Q20160315/DEC16A/20160308/c4d_160309_025702_ooi_i_v1.fits.fz",
+          "radec": [
+            [
+              150.1968116,
+              0.2819499
+            ],
+            [
+              150.2140212,
+              0.2894919
+            ],
+            [
+              150.2046426,
+              0.2853674
+            ]
+          ],
+          "field_separations": [
+            0.5177457247857442,
+            0.5362852499559901,
+            0.5261761331792354
+          ]
+        },
+        {
+          "release_date": "2017-08-30",
+          "exposure": 280.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524697,
+          "dec_center": 0.15280555555555556,
+          "DATE-OBS": "2016-03-09T02:56:41.673606",
+          "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+          "md5sum": "985c907d04a412285fdc171ecf3dd830",
+          "ra_center": 149.69504166666667,
+          "archive_filename": "/net/archive/pipeline/Q20160315/DEC16A/20160308/c4d_160309_030212_ooi_i_v1.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 280.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524697,
+          "file:dec_center": 0.15280555555555556,
+          "file:DATE-OBS": "2016-03-09T02:56:41.673606",
+          "file:ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+          "file:md5sum": "985c907d04a412285fdc171ecf3dd830",
+          "file:ra_center": 149.69504166666667,
+          "file:archive_filename": "/net/archive/pipeline/Q20160315/DEC16A/20160308/c4d_160309_030212_ooi_i_v1.fits.fz",
+          "radec": [
+            [
+              150.1967393,
+              0.2819761
+            ],
+            [
+              150.2139496,
+              0.2895179
+            ],
+            [
+              150.2045706,
+              0.2853935
+            ]
+          ],
+          "field_separations": [
+            0.5180576450460582,
+            0.5366132894829888,
+            0.5264954528236451
+          ]
+        },
+        {
+          "release_date": "2017-08-30",
+          "exposure": 280.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524698,
+          "dec_center": 0.15391666666666667,
+          "DATE-OBS": "2016-03-09T03:01:50.154178",
+          "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+          "md5sum": "de78344c209c8b806e7c06e5b0443094",
+          "ra_center": 149.69483333333332,
+          "archive_filename": "/net/archive/pipeline/Q20160315/DEC16A/20160308/c4d_160309_030718_ooi_i_v1.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 280.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524698,
+          "file:dec_center": 0.15391666666666667,
+          "file:DATE-OBS": "2016-03-09T03:01:50.154178",
+          "file:ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+          "file:md5sum": "de78344c209c8b806e7c06e5b0443094",
+          "file:ra_center": 149.69483333333332,
+          "file:archive_filename": "/net/archive/pipeline/Q20160315/DEC16A/20160308/c4d_160309_030718_ooi_i_v1.fits.fz",
+          "radec": [
+            [
+              150.1966672,
+              0.2820021
+            ],
+            [
+              150.2138783,
+              0.2895438
+            ],
+            [
+              150.2044989,
+              0.2854195
+            ]
+          ],
+          "field_separations": [
+            0.5179201279738688,
+            0.5364703609156628,
+            0.5263554480928749
+          ]
+        },
+        {
+          "release_date": "2016-03-01",
+          "exposure": 119.0,
+          "proposal": "2014B-0404",
+          "caldat": "2016-03-01",
+          "EXPNUM": 522104,
+          "dec_center": -0.116,
+          "DATE-OBS": "2016-03-02T04:14:09.157768",
+          "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+          "md5sum": "1e7bf26f01639f5acb3c619bfffd723c",
+          "ra_center": 151.106,
+          "archive_filename": "/net/archive/pipe/20160301/ct4m/2014B-0404/c4d_160302_041657_ooi_r_ls9.fits.fz",
+          "file:release_date": "2016-03-01",
+          "file:exposure": 119.0,
+          "file:proposal": "2014B-0404",
+          "file:caldat": "2016-03-01",
+          "file:EXPNUM": 522104,
+          "file:dec_center": -0.116,
+          "file:DATE-OBS": "2016-03-02T04:14:09.157768",
+          "file:ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+          "file:md5sum": "1e7bf26f01639f5acb3c619bfffd723c",
+          "file:ra_center": 151.106,
+          "file:archive_filename": "/net/archive/pipe/20160301/ct4m/2014B-0404/c4d_160302_041657_ooi_r_ls9.fits.fz",
+          "radec": [
+            [
+              150.3411034,
+              0.2324162
+            ],
+            [
+              150.3567866,
+              0.240221
+            ],
+            [
+              150.348241,
+              0.2359524
+            ]
+          ],
+          "field_separations": [
+            0.8405107345331214,
+            0.8295853424839555,
+            0.8355039558819712
+          ]
+        },
+        {
+          "release_date": "2016-04-10",
+          "exposure": 189.0,
+          "proposal": "2014B-0404",
+          "caldat": "2016-04-10",
+          "EXPNUM": 536312,
+          "dec_center": 1.45858333333333,
+          "DATE-OBS": "2016-04-11T01:23:18.549505",
+          "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+          "md5sum": "a6bf6ce1571d9ff84eac87f8feb1657d",
+          "ra_center": 150.267083333333,
+          "archive_filename": "/net/archive/pipeline/Q20160419/DEC16A/20160407/c4d_160411_012717_ooi_z_v1.fits.fz",
+          "file:release_date": "2016-04-10",
+          "file:exposure": 189.0,
+          "file:proposal": "2014B-0404",
+          "file:caldat": "2016-04-10",
+          "file:EXPNUM": 536312,
+          "file:dec_center": 1.45858333333333,
+          "file:DATE-OBS": "2016-04-11T01:23:18.549505",
+          "file:ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+          "file:md5sum": "a6bf6ce1571d9ff84eac87f8feb1657d",
+          "file:ra_center": 150.267083333333,
+          "file:archive_filename": "/net/archive/pipeline/Q20160419/DEC16A/20160407/c4d_160411_012717_ooi_z_v1.fits.fz",
+          "radec": [
+            [
+              149.663607,
+              0.5195886
+            ],
+            [
+              149.6871918,
+              0.5255559
+            ],
+            [
+              149.6743362,
+              0.5222932
+            ]
+          ],
+          "field_separations": [
+            1.1160908816594326,
+            1.0984518854462284,
+            1.1080436105506337
+          ]
+        },
+        {
+          "release_date": "2017-08-30",
+          "exposure": 180.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524691,
+          "dec_center": 0.15,
+          "DATE-OBS": "2016-03-09T02:28:55.283877",
+          "ifilter": "g DECam SDSS c0001 4720.0 1520.0",
+          "md5sum": "9c718ee9fe14d33eafe09fb43d264a31",
+          "ra_center": 149.7,
+          "archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_023245_ooi_g_ls9.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 180.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524691,
+          "file:dec_center": 0.15,
+          "file:DATE-OBS": "2016-03-09T02:28:55.283877",
+          "file:ifilter": "g DECam SDSS c0001 4720.0 1520.0",
+          "file:md5sum": "9c718ee9fe14d33eafe09fb43d264a31",
+          "file:ra_center": 149.7,
+          "file:archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_023245_ooi_g_ls9.fits.fz",
+          "radec": [
+            [
+              150.1971405,
+              0.2818311
+            ],
+            [
+              150.2143465,
+              0.2893737
+            ],
+            [
+              150.2049699,
+              0.2852489
+            ]
+          ],
+          "field_separations": [
+            0.5143213445809344,
+            0.5328935970453128,
+            0.5227667761412952
+          ]
+        },
+        {
+          "release_date": "2017-08-30",
+          "exposure": 250.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524692,
+          "dec_center": 0.15,
+          "DATE-OBS": "2016-03-09T02:32:23.756106",
+          "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+          "md5sum": "5d6ceb523aec2e341da9d9e4784b5dd1",
+          "ra_center": 149.7,
+          "archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_023724_ooi_r_ls9.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 250.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524692,
+          "file:dec_center": 0.15,
+          "file:DATE-OBS": "2016-03-09T02:32:23.756106",
+          "file:ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+          "file:md5sum": "5d6ceb523aec2e341da9d9e4784b5dd1",
+          "file:ra_center": 149.7,
+          "file:archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_023724_ooi_r_ls9.fits.fz",
+          "radec": [
+            [
+              150.1970836,
+              0.2818517
+            ],
+            [
+              150.2142902,
+              0.2893942
+            ],
+            [
+              150.2049133,
+              0.2852694
+            ]
+          ],
+          "field_separations": [
+            0.5142716010298668,
+            0.5328446044045941,
+            0.5227173749568093
+          ]
+        },
+        {
+          "release_date": "2017-08-30",
+          "exposure": 180.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524689,
+          "dec_center": 0.15,
+          "DATE-OBS": "2016-03-09T02:21:58.140931",
+          "ifilter": "g DECam SDSS c0001 4720.0 1520.0",
+          "md5sum": "facfab10b3e140375e3ecd4e46735c97",
+          "ra_center": 149.7,
+          "archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_022548_ooi_g_ls9.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 180.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524689,
+          "file:dec_center": 0.15,
+          "file:DATE-OBS": "2016-03-09T02:21:58.140931",
+          "file:ifilter": "g DECam SDSS c0001 4720.0 1520.0",
+          "file:md5sum": "facfab10b3e140375e3ecd4e46735c97",
+          "file:ra_center": 149.7,
+          "file:archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_022548_ooi_g_ls9.fits.fz",
+          "radec": [
+            [
+              150.197238,
+              0.2817959
+            ],
+            [
+              150.214443,
+              0.2893387
+            ],
+            [
+              150.2050669,
+              0.2852137
+            ]
+          ],
+          "field_separations": [
+            0.5144065759790183,
+            0.5329775417139929,
+            0.5228514208732197
+          ]
+        },
+        {
+          "release_date": "2017-08-30",
+          "exposure": 180.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524690,
+          "dec_center": 0.15,
+          "DATE-OBS": "2016-03-09T02:25:27.068550",
+          "ifilter": "g DECam SDSS c0001 4720.0 1520.0",
+          "md5sum": "04c9b4ee7f0be8d10a53a136105f7a4b",
+          "ra_center": 149.7,
+          "archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_022917_ooi_g_ls9.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 180.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524690,
+          "file:dec_center": 0.15,
+          "file:DATE-OBS": "2016-03-09T02:25:27.068550",
+          "file:ifilter": "g DECam SDSS c0001 4720.0 1520.0",
+          "file:md5sum": "04c9b4ee7f0be8d10a53a136105f7a4b",
+          "file:ra_center": 149.7,
+          "file:archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_022917_ooi_g_ls9.fits.fz",
+          "radec": [
+            [
+              150.1971892,
+              0.2818135
+            ],
+            [
+              150.2143947,
+              0.2893562
+            ],
+            [
+              150.2050183,
+              0.2852313
+            ]
+          ],
+          "field_separations": [
+            0.5143638866643534,
+            0.5329354968923635,
+            0.5228090254061944
+          ]
+        },
+        {
+          "release_date": "2017-08-30",
+          "exposure": 300.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524700,
+          "dec_center": 0.15,
+          "DATE-OBS": "2016-03-09T03:13:36.202416",
+          "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+          "md5sum": "df63bcf8083ffe20246022a0eb63a581",
+          "ra_center": 149.7,
+          "archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_031926_ooi_z_ls9.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 300.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524700,
+          "file:dec_center": 0.15,
+          "file:DATE-OBS": "2016-03-09T03:13:36.202416",
+          "file:ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+          "file:md5sum": "df63bcf8083ffe20246022a0eb63a581",
+          "file:ra_center": 149.7,
+          "file:archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_031926_ooi_z_ls9.fits.fz",
+          "radec": [
+            [
+              150.1964998,
+              0.2820626
+            ],
+            [
+              150.2137127,
+              0.2896039
+            ],
+            [
+              150.2043323,
+              0.2854798
+            ]
+          ],
+          "field_separations": [
+            0.513761483961185,
+            0.5323421851953293,
+            0.5222107675971371
+          ]
+        },
+        {
+          "release_date": "2017-08-30",
+          "exposure": 300.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524701,
+          "dec_center": 0.15,
+          "DATE-OBS": "2016-03-09T03:19:03.863891",
+          "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+          "md5sum": "f9426328e38eafd49e2c1c71c3872e96",
+          "ra_center": 149.7,
+          "archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_032454_ooi_z_ls9.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 300.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524701,
+          "file:dec_center": 0.15,
+          "file:DATE-OBS": "2016-03-09T03:19:03.863891",
+          "file:ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+          "file:md5sum": "f9426328e38eafd49e2c1c71c3872e96",
+          "file:ra_center": 149.7,
+          "file:archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_032454_ooi_z_ls9.fits.fz",
+          "radec": [
+            [
+              150.1964232,
+              0.2820903
+            ],
+            [
+              150.2136369,
+              0.2896314
+            ],
+            [
+              150.2042561,
+              0.2855074
+            ]
+          ],
+          "field_separations": [
+            0.5136945753903267,
+            0.532276285935998,
+            0.522144319202487
+          ]
+        },
+        {
+          "release_date": "2017-08-30",
+          "exposure": 250.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524693,
+          "dec_center": 0.15,
+          "DATE-OBS": "2016-03-09T02:37:03.621055",
+          "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+          "md5sum": "0351e247bf256f363a3dd1d0ec33af2c",
+          "ra_center": 149.7,
+          "archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_024206_ooi_r_ls9.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 250.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524693,
+          "file:dec_center": 0.15,
+          "file:DATE-OBS": "2016-03-09T02:37:03.621055",
+          "file:ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+          "file:md5sum": "0351e247bf256f363a3dd1d0ec33af2c",
+          "file:ra_center": 149.7,
+          "file:archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_024206_ooi_r_ls9.fits.fz",
+          "radec": [
+            [
+              150.1970182,
+              0.2818753
+            ],
+            [
+              150.2142255,
+              0.2894177
+            ],
+            [
+              150.2048482,
+              0.285293
+            ]
+          ],
+          "field_separations": [
+            0.5142144249753848,
+            0.5327882914016828,
+            0.5226605923977139
+          ]
+        },
+        {
+          "release_date": "2017-08-30",
+          "exposure": 300.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524702,
+          "dec_center": 0.15,
+          "DATE-OBS": "2016-03-09T03:24:31.941544",
+          "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+          "md5sum": "36e0577f54b81f88ba04753452da9345",
+          "ra_center": 149.7,
+          "archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_033020_ooi_z_ls9.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 300.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524702,
+          "file:dec_center": 0.15,
+          "file:DATE-OBS": "2016-03-09T03:24:31.941544",
+          "file:ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+          "file:md5sum": "36e0577f54b81f88ba04753452da9345",
+          "file:ra_center": 149.7,
+          "file:archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_033020_ooi_z_ls9.fits.fz",
+          "radec": [
+            [
+              150.1963465,
+              0.282118
+            ],
+            [
+              150.2135611,
+              0.289659
+            ],
+            [
+              150.2041797,
+              0.285535
+            ]
+          ],
+          "field_separations": [
+            0.5136275860424449,
+            0.5322103070331865,
+            0.5220777905470001
+          ]
+        },
+        {
+          "release_date": "2017-08-30",
+          "exposure": 250.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524694,
+          "dec_center": 0.15,
+          "DATE-OBS": "2016-03-09T02:41:42.640329",
+          "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+          "md5sum": "2533c56581ba53aacf6ffaa65aea5aa4",
+          "ra_center": 149.7,
+          "archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_024643_ooi_r_ls9.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 250.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524694,
+          "file:dec_center": 0.15,
+          "file:DATE-OBS": "2016-03-09T02:41:42.640329",
+          "file:ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+          "file:md5sum": "2533c56581ba53aacf6ffaa65aea5aa4",
+          "file:ra_center": 149.7,
+          "file:archive_filename": "/net/archive/pipe/20160308/ct4m/2016A-0104/c4d_160309_024643_ooi_r_ls9.fits.fz",
+          "radec": [
+            [
+              150.196953,
+              0.2818989
+            ],
+            [
+              150.214161,
+              0.2894411
+            ],
+            [
+              150.2047832,
+              0.2853165
+            ]
+          ],
+          "field_separations": [
+            0.5141574247311187,
+            0.5327321514942505,
+            0.522603984410666
+          ]
+        },
+        {
+          "release_date": "2016-04-10",
+          "exposure": 190.0,
+          "proposal": "2014B-0404",
+          "caldat": "2016-04-10",
+          "EXPNUM": 536315,
+          "dec_center": 1.456,
+          "DATE-OBS": "2016-04-11T01:34:43.339384",
+          "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+          "md5sum": "d57b2b3c958c7973ad04224b6f7adad4",
+          "ra_center": 150.265,
+          "archive_filename": "/net/archive/pipe/20160410/ct4m/2014B-0404/c4d_160411_013844_ooi_r_ls9.fits.fz",
+          "file:release_date": "2016-04-10",
+          "file:exposure": 190.0,
+          "file:proposal": "2014B-0404",
+          "file:caldat": "2016-04-10",
+          "file:EXPNUM": 536315,
+          "file:dec_center": 1.456,
+          "file:DATE-OBS": "2016-04-11T01:34:43.339384",
+          "file:ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+          "file:md5sum": "d57b2b3c958c7973ad04224b6f7adad4",
+          "file:ra_center": 150.265,
+          "file:archive_filename": "/net/archive/pipe/20160410/ct4m/2014B-0404/c4d_160411_013844_ooi_r_ls9.fits.fz",
+          "radec": [
+            [
+              149.6635211,
+              0.5196402
+            ],
+            [
+              149.6871071,
+              0.525607
+            ],
+            [
+              149.6742509,
+              0.5223446
+            ]
+          ],
+          "field_separations": [
+            1.1127951536422835,
+            1.0951600817504787,
+            1.1047495532570872
+          ]
+        },
+        {
+          "release_date": "2017-08-30",
+          "exposure": 300.0,
+          "proposal": "2016A-0104",
+          "caldat": "2016-03-08",
+          "EXPNUM": 524699,
+          "dec_center": 0.15097222222222223,
+          "DATE-OBS": "2016-03-09T03:06:58.147458",
+          "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+          "md5sum": "27a53b37ef9855b7a013ba5c48c5f83d",
+          "ra_center": 149.6975,
+          "archive_filename": "/net/archive/pipeline/Q20160315/DEC16A/20160308/c4d_160309_031247_ooi_z_v1.fits.fz",
+          "file:release_date": "2017-08-30",
+          "file:exposure": 300.0,
+          "file:proposal": "2016A-0104",
+          "file:caldat": "2016-03-08",
+          "file:EXPNUM": 524699,
+          "file:dec_center": 0.15097222222222223,
+          "file:DATE-OBS": "2016-03-09T03:06:58.147458",
+          "file:ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+          "file:md5sum": "27a53b37ef9855b7a013ba5c48c5f83d",
+          "file:ra_center": 149.6975,
+          "file:archive_filename": "/net/archive/pipeline/Q20160315/DEC16A/20160308/c4d_160309_031247_ooi_z_v1.fits.fz",
+          "radec": [
+            [
+              150.1965928,
+              0.282029
+            ],
+            [
+              150.2138048,
+              0.2895705
+            ],
+            [
+              150.2044249,
+              0.2854463
+            ]
+          ],
+          "field_separations": [
+            0.5160114261255326,
+            0.534582304390861,
+            0.524456213220612
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "caldat",
+          "DATE-OBS",
+          "ra_center",
+          "dec_center",
+          "exposure",
+          "ifilter",
+          "EXPNUM",
+          "proposal",
+          "release_date"
+        ],
+        "search": [
+          [
+            "caldat",
+            "2017-01-01",
+            "2017-05-01"
+          ],
+          [
+            "ra_center",
+            149.9702222,
+            154.6854878
+          ],
+          [
+            "dec_center",
+            -2.7166033,
+            0.6445592000000001
+          ],
+          [
+            "exposure",
+            100,
+            5000
+          ],
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "instcal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ]
+        ]
+      },
+      "n": 60,
+      "matches": [
+        {
+          "release_date": "2017-02-28",
+          "exposure": 102.0,
+          "proposal": "2014B-0404",
+          "caldat": "2017-02-28",
+          "EXPNUM": 624501,
+          "dec_center": -1.67863888888889,
+          "DATE-OBS": "2017-03-01T03:26:55.910259",
+          "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+          "md5sum": "259554ea1b3752f71e2af036146020b2",
+          "ra_center": 151.939875,
+          "archive_filename": "/net/archive/pipe/20170228/ct4m/2014B-0404/c4d_170301_032928_ooi_r_v1.fits.fz",
+          "file:release_date": "2017-02-28",
+          "file:exposure": 102.0,
+          "file:proposal": "2014B-0404",
+          "file:caldat": "2017-02-28",
+          "file:EXPNUM": 624501,
+          "file:dec_center": -1.67863888888889,
+          "file:DATE-OBS": "2017-03-01T03:26:55.910259",
+          "file:ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+          "file:md5sum": "259554ea1b3752f71e2af036146020b2",
+          "file:ra_center": 151.939875,
+          "file:archive_filename": "/net/archive/pipe/20170228/ct4m/2014B-0404/c4d_170301_032928_ooi_r_v1.fits.fz",
+          "radec": [
+            [
+              152.2025997,
+              -1.1773106
+            ],
+            [
+              152.1930188,
+              -1.1314441
+            ],
+            [
+              152.1982702,
+              -1.1563854
+            ]
+          ],
+          "field_separations": [
+            0.5659461873405993,
+            0.6028672515323044,
+            0.5826314952138367
+          ]
+        },
+        {
+          "release_date": "2017-03-15",
+          "exposure": 100.0,
+          "proposal": "2014B-0404",
+          "caldat": "2017-03-15",
+          "EXPNUM": 630676,
+          "dec_center": -1.55780555555556,
+          "DATE-OBS": "2017-03-16T01:34:12.740026",
+          "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+          "md5sum": "e4a0125c2d4b95b27cb19cf71d0f3161",
+          "ra_center": 151.354166666667,
+          "archive_filename": "/net/archive/pipe/20170315/ct4m/2014B-0404/c4d_170316_013643_ooi_z_ls9.fits.fz",
+          "file:release_date": "2017-03-15",
+          "file:exposure": 100.0,
+          "file:proposal": "2014B-0404",
+          "file:caldat": "2017-03-15",
+          "file:EXPNUM": 630676,
+          "file:dec_center": -1.55780555555556,
+          "file:DATE-OBS": "2017-03-16T01:34:12.740026",
+          "file:ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+          "file:md5sum": "e4a0125c2d4b95b27cb19cf71d0f3161",
+          "file:ra_center": 151.354166666667,
+          "file:archive_filename": "/net/archive/pipe/20170315/ct4m/2014B-0404/c4d_170316_013643_ooi_z_ls9.fits.fz",
+          "radec": [
+            [
+              151.8936161,
+              -1.0666101
+            ],
+            [
+              151.8899289,
+              -1.0220039
+            ],
+            [
+              151.8919763,
+              -1.0462552
+            ]
+          ],
+          "field_separations": [
+            0.7294269378345751,
+            0.7575701302162156,
+            0.7420978536254317
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "caldat",
+          "DATE-OBS",
+          "ra_center",
+          "dec_center",
+          "exposure",
+          "ifilter",
+          "EXPNUM",
+          "proposal",
+          "release_date"
+        ],
+        "search": [
+          [
+            "caldat",
+            "2018-01-01",
+            "2018-05-01"
+          ],
+          [
+            "ra_center",
+            151.76003690000002,
+            156.55193599999998
+          ],
+          [
+            "dec_center",
+            -4.1368184,
+            -0.6990281999999999
+          ],
+          [
+            "exposure",
+            100,
+            5000
+          ],
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "instcal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ]
+        ]
+      },
+      "n": 4,
+      "matches": []
+    },
+    {
+      "year": 2019,
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "caldat",
+          "DATE-OBS",
+          "ra_center",
+          "dec_center",
+          "exposure",
+          "ifilter",
+          "EXPNUM",
+          "proposal",
+          "release_date"
+        ],
+        "search": [
+          [
+            "caldat",
+            "2019-01-01",
+            "2019-05-01"
+          ],
+          [
+            "ra_center",
+            153.5438854,
+            158.45882179999998
+          ],
+          [
+            "dec_center",
+            -5.584188299999999,
+            -2.0413523
+          ],
+          [
+            "exposure",
+            100,
+            5000
+          ],
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "instcal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ]
+        ]
+      },
+      "n": 34,
+      "matches": []
+    },
+    {
+      "year": 2020,
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "caldat",
+          "DATE-OBS",
+          "ra_center",
+          "dec_center",
+          "exposure",
+          "ifilter",
+          "EXPNUM",
+          "proposal",
+          "release_date"
+        ],
+        "search": [
+          [
+            "caldat",
+            "2020-01-01",
+            "2020-05-01"
+          ],
+          [
+            "ra_center",
+            155.3234749,
+            160.40653
+          ],
+          [
+            "dec_center",
+            -7.0555363,
+            -3.3724893000000002
+          ],
+          [
+            "exposure",
+            100,
+            5000
+          ],
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "instcal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ]
+        ]
+      },
+      "n": 0,
+      "matches": []
+    },
+    {
+      "year": 2021,
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "caldat",
+          "DATE-OBS",
+          "ra_center",
+          "dec_center",
+          "exposure",
+          "ifilter",
+          "EXPNUM",
+          "proposal",
+          "release_date"
+        ],
+        "search": [
+          [
+            "caldat",
+            "2021-01-01",
+            "2021-05-01"
+          ],
+          [
+            "ra_center",
+            157.1101165,
+            162.3874165
+          ],
+          [
+            "dec_center",
+            -8.5469304,
+            -4.702223699999999
+          ],
+          [
+            "exposure",
+            100,
+            5000
+          ],
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "instcal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ]
+        ]
+      },
+      "n": 2,
+      "matches": []
+    },
+    {
+      "year": 2022,
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "caldat",
+          "DATE-OBS",
+          "ra_center",
+          "dec_center",
+          "exposure",
+          "ifilter",
+          "EXPNUM",
+          "proposal",
+          "release_date"
+        ],
+        "search": [
+          [
+            "caldat",
+            "2022-01-01",
+            "2022-05-01"
+          ],
+          [
+            "ra_center",
+            158.8986777,
+            164.4211982
+          ],
+          [
+            "dec_center",
+            -10.0543925,
+            -6.021214199999999
+          ],
+          [
+            "exposure",
+            100,
+            5000
+          ],
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "instcal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ]
+        ]
+      },
+      "n": 0,
+      "matches": []
+    },
+    {
+      "year": 2023,
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "caldat",
+          "DATE-OBS",
+          "ra_center",
+          "dec_center",
+          "exposure",
+          "ifilter",
+          "EXPNUM",
+          "proposal",
+          "release_date"
+        ],
+        "search": [
+          [
+            "caldat",
+            "2023-01-01",
+            "2023-05-01"
+          ],
+          [
+            "ra_center",
+            160.6900017,
+            166.4993594
+          ],
+          [
+            "dec_center",
+            -11.5735314,
+            -7.3269804
+          ],
+          [
+            "exposure",
+            100,
+            5000
+          ],
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "instcal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ]
+        ]
+      },
+      "n": 67,
+      "matches": []
+    },
+    {
+      "year": 2024,
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "caldat",
+          "DATE-OBS",
+          "ra_center",
+          "dec_center",
+          "exposure",
+          "ifilter",
+          "EXPNUM",
+          "proposal",
+          "release_date"
+        ],
+        "search": [
+          [
+            "caldat",
+            "2024-01-01",
+            "2024-05-01"
+          ],
+          [
+            "ra_center",
+            162.4753435,
+            168.6235964
+          ],
+          [
+            "dec_center",
+            -13.099954199999999,
+            -8.6085914
+          ],
+          [
+            "exposure",
+            100,
+            5000
+          ],
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "instcal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ]
+        ]
+      },
+      "n": 3,
+      "matches": []
+    },
+    {
+      "year": 2025,
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "caldat",
+          "DATE-OBS",
+          "ra_center",
+          "dec_center",
+          "exposure",
+          "ifilter",
+          "EXPNUM",
+          "proposal",
+          "release_date"
+        ],
+        "search": [
+          [
+            "caldat",
+            "2025-01-01",
+            "2025-05-01"
+          ],
+          [
+            "ra_center",
+            164.272071,
+            170.7904158
+          ],
+          [
+            "dec_center",
+            -14.628946299999999,
+            -9.8804564
+          ],
+          [
+            "exposure",
+            100,
+            5000
+          ],
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "instcal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ]
+        ]
+      },
+      "n": 10,
+      "matches": []
+    },
+    {
+      "year": 2026,
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "caldat",
+          "DATE-OBS",
+          "ra_center",
+          "dec_center",
+          "exposure",
+          "ifilter",
+          "EXPNUM",
+          "proposal",
+          "release_date"
+        ],
+        "search": [
+          [
+            "caldat",
+            "2026-01-01",
+            "2026-05-01"
+          ],
+          [
+            "ra_center",
+            166.0714623,
+            173.01027
+          ],
+          [
+            "dec_center",
+            -16.155304100000002,
+            -11.1322978
+          ],
+          [
+            "exposure",
+            100,
+            5000
+          ],
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "instcal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ]
+        ]
+      },
+      "n": 2,
+      "matches": []
+    }
+  ]
+}

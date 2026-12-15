@@ -1,0 +1,639 @@
+{
+  "snapshot_sha256": "d45c020780f4dc6cd05d3f06a5ea70ddfb01b8bb82241ee79e7041a0772d4992",
+  "counts": {
+    "snapshot_rows": 8952834,
+    "season_subaru_rows": 238141,
+    "region_subaru_rows": 87673,
+    "masked_target_rows": 17
+  },
+  "tracklets": 1481,
+  "controls": {
+    "candidate_positive": {
+      "labels": [
+        "jan-control-0",
+        "jan-control-4"
+      ],
+      "mjd": [
+        57038.62780333334,
+        57043.596854999996
+      ],
+      "same_original_label": false,
+      "near_target_sky": true,
+      "same_run": true,
+      "temporal_null": [
+        {
+          "original_nights": [
+            57038,
+            57040,
+            57041
+          ],
+          "assigned_nights": [
+            57038,
+            57041,
+            57040
+          ],
+          "max_035": 1,
+          "max_075": 1
+        },
+        {
+          "original_nights": [
+            57038,
+            57040,
+            57041
+          ],
+          "assigned_nights": [
+            57040,
+            57038,
+            57041
+          ],
+          "max_035": 1,
+          "max_075": 1
+        },
+        {
+          "original_nights": [
+            57038,
+            57040,
+            57041
+          ],
+          "assigned_nights": [
+            57040,
+            57041,
+            57038
+          ],
+          "max_035": 0,
+          "max_075": 0
+        },
+        {
+          "original_nights": [
+            57038,
+            57040,
+            57041
+          ],
+          "assigned_nights": [
+            57041,
+            57038,
+            57040
+          ],
+          "max_035": 0,
+          "max_075": 0
+        },
+        {
+          "original_nights": [
+            57038,
+            57040,
+            57041
+          ],
+          "assigned_nights": [
+            57041,
+            57040,
+            57038
+          ],
+          "max_035": 1,
+          "max_075": 1
+        }
+      ],
+      "coverage_nights": [
+        57038,
+        57040,
+        57041
+      ],
+      "interior_pool": 3,
+      "endpoint_family_count": 54,
+      "best_endpoint_rms_arcsec": 0.13506726625092233,
+      "max_035": 3,
+      "max_075": 3,
+      "nearest_interiors": [
+        {
+          "id": "jan-control-2",
+          "night": 57040,
+          "rms_arcsec": 0.2104920842298953
+        },
+        {
+          "id": "jan-control-3",
+          "night": 57041,
+          "rms_arcsec": 0.27843741271676614
+        },
+        {
+          "id": "jan-control-1",
+          "night": 57038,
+          "rms_arcsec": 0.3021406035045841
+        }
+      ],
+      "one_state_held": [
+        {
+          "id": "jan-control-1",
+          "night": 57038,
+          "rms_arcsec": 0.3021406035045841
+        },
+        {
+          "id": "jan-control-2",
+          "night": 57040,
+          "rms_arcsec": 0.2104920842298953
+        },
+        {
+          "id": "jan-control-3",
+          "night": 57041,
+          "rms_arcsec": 0.27843741271676614
+        }
+      ],
+      "best_state": {
+        "state": [
+          -30.7521724718922,
+          18.677604569711992,
+          1.2041762766245423,
+          -0.001595548376062215,
+          -0.002599081477572681,
+          -0.0022795735753328807
+        ],
+        "reference_tdb_mjd": 57038.59970759692,
+        "training_rms_arcsec": 0.13573070093460043,
+        "radius_au": 36.0,
+        "radial_fraction": 0.0
+      }
+    },
+    "named_control_2015_BS646": {
+      "labels": [
+        "known-blind-0",
+        "known-blind-2"
+      ],
+      "mjd": [
+        57038.59891666666,
+        57043.609809999994
+      ],
+      "same_original_label": false,
+      "near_target_sky": true,
+      "same_run": true,
+      "temporal_null": [],
+      "coverage_nights": [
+        57038,
+        57040,
+        57041
+      ],
+      "interior_pool": 1,
+      "endpoint_family_count": 51,
+      "best_endpoint_rms_arcsec": 0.11644611542239085,
+      "max_035": 1,
+      "max_075": 1,
+      "nearest_interiors": [
+        {
+          "id": "known-blind-1",
+          "night": 57038,
+          "rms_arcsec": 0.09796669978722375
+        }
+      ],
+      "one_state_held": [
+        {
+          "id": "known-blind-1",
+          "night": 57038,
+          "rms_arcsec": 0.09796669978722375
+        }
+      ],
+      "best_state": {
+        "state": [
+          -29.066238085870964,
+          17.607902549248685,
+          1.0557908934545797,
+          -0.001581290450087726,
+          -0.0025963069045435577,
+          -0.002377201456560567
+        ],
+        "reference_tdb_mjd": 57038.565507596904,
+        "training_rms_arcsec": 0.11674217581411059,
+        "radius_au": 34.0,
+        "radial_fraction": 0.0
+      }
+    }
+  },
+  "unshifted_real_pairs": [
+    {
+      "labels": [
+        "H442305",
+        "H442327"
+      ],
+      "mjd": [
+        57038.598675,
+        57042.38975
+      ],
+      "same_original_label": false,
+      "near_target_sky": true,
+      "same_run": false,
+      "temporal_null": [],
+      "coverage_nights": [
+        57038,
+        57040
+      ],
+      "interior_pool": 0,
+      "endpoint_family_count": 76,
+      "best_endpoint_rms_arcsec": 0.15388408229305112,
+      "max_035": 0,
+      "max_075": 0,
+      "nearest_interiors": [],
+      "one_state_held": []
+    },
+    {
+      "labels": [
+        "H442305",
+        "H442334"
+      ],
+      "mjd": [
+        57038.598675,
+        57043.58901
+      ],
+      "same_original_label": false,
+      "near_target_sky": true,
+      "same_run": true,
+      "temporal_null": [],
+      "coverage_nights": [
+        57038,
+        57040,
+        57041
+      ],
+      "interior_pool": 1,
+      "endpoint_family_count": 76,
+      "best_endpoint_rms_arcsec": 0.13200769500393486,
+      "max_035": 1,
+      "max_075": 1,
+      "nearest_interiors": [
+        {
+          "id": "H442327",
+          "night": 57041,
+          "rms_arcsec": 0.18350840259536655
+        }
+      ],
+      "one_state_held": [
+        {
+          "id": "H442327",
+          "night": 57041,
+          "rms_arcsec": 0.18350840259536655
+        }
+      ],
+      "best_state": {
+        "state": [
+          -37.54648676206074,
+          22.8374527218709,
+          2.1706312890288935,
+          -0.0025563596748643734,
+          -0.0013172752031117834,
+          0.0008043030338814589
+        ],
+        "reference_tdb_mjd": 57038.5439275969,
+        "training_rms_arcsec": 0.1322860008199061,
+        "radius_au": 44.0,
+        "radial_fraction": 0.425
+      }
+    },
+    {
+      "labels": [
+        "H444126",
+        "H444131"
+      ],
+      "mjd": [
+        57038.6115,
+        57043.611515
+      ],
+      "same_original_label": false,
+      "near_target_sky": false,
+      "same_run": true,
+      "temporal_null": [],
+      "coverage_nights": [
+        57038,
+        57041
+      ],
+      "interior_pool": 1,
+      "endpoint_family_count": 100,
+      "best_endpoint_rms_arcsec": 0.13294930437672925,
+      "max_035": 1,
+      "max_075": 1,
+      "nearest_interiors": [
+        {
+          "id": "H455602",
+          "night": 57038,
+          "rms_arcsec": 0.26029114592414254
+        }
+      ],
+      "one_state_held": [
+        {
+          "id": "H455602",
+          "night": 57038,
+          "rms_arcsec": 0.26029114592414254
+        }
+      ],
+      "best_state": {
+        "state": [
+          -34.746817618752175,
+          19.659629576904795,
+          2.4812609716304066,
+          -0.0018118809137656754,
+          -0.003182129956377245,
+          -0.0010336861168296662
+        ],
+        "reference_tdb_mjd": 57038.55236759691,
+        "training_rms_arcsec": 0.1414727153474923,
+        "radius_au": 40.0,
+        "radial_fraction": 0.0
+      }
+    },
+    {
+      "labels": [
+        "H444136",
+        "H444136"
+      ],
+      "mjd": [
+        57038.6115,
+        57043.598373333334
+      ],
+      "same_original_label": true,
+      "near_target_sky": false,
+      "same_run": true,
+      "temporal_null": [],
+      "coverage_nights": [],
+      "interior_pool": 1,
+      "endpoint_family_count": 83,
+      "best_endpoint_rms_arcsec": 0.08598471104373441,
+      "max_035": 0,
+      "max_075": 0,
+      "nearest_interiors": [
+        {
+          "id": "H455602",
+          "night": 57038,
+          "rms_arcsec": 899.3180903298529
+        }
+      ],
+      "one_state_held": [
+        {
+          "id": "H455602",
+          "night": 57038,
+          "rms_arcsec": 899.3567072035938
+        }
+      ],
+      "best_state": {
+        "state": [
+          -33.90558704103273,
+          19.100016309367412,
+          2.568990133221009,
+          -0.0018038987171567797,
+          -0.00330291627011082,
+          8.364619214824941e-06
+        ],
+        "reference_tdb_mjd": 57038.55236759691,
+        "training_rms_arcsec": 0.08598471104373441,
+        "radius_au": 39.0,
+        "radial_fraction": 0.0
+      }
+    },
+    {
+      "labels": [
+        "H442646",
+        "H442660"
+      ],
+      "mjd": [
+        57038.612035,
+        57043.60982
+      ],
+      "same_original_label": false,
+      "near_target_sky": true,
+      "same_run": true,
+      "temporal_null": [],
+      "coverage_nights": [],
+      "interior_pool": 0,
+      "endpoint_family_count": 96,
+      "best_endpoint_rms_arcsec": 0.15506937595126571,
+      "max_035": 0,
+      "max_075": 0,
+      "nearest_interiors": [],
+      "one_state_held": []
+    },
+    {
+      "labels": [
+        "H441907",
+        "H441914"
+      ],
+      "mjd": [
+        57038.6156125,
+        57043.60982
+      ],
+      "same_original_label": false,
+      "near_target_sky": true,
+      "same_run": true,
+      "temporal_null": [],
+      "coverage_nights": [
+        57038,
+        57041
+      ],
+      "interior_pool": 0,
+      "endpoint_family_count": 80,
+      "best_endpoint_rms_arcsec": 0.09846460414715887,
+      "max_035": 0,
+      "max_075": 0,
+      "nearest_interiors": [],
+      "one_state_held": []
+    },
+    {
+      "labels": [
+        "H444144",
+        "H444144"
+      ],
+      "mjd": [
+        57038.616969999995,
+        57043.585065
+      ],
+      "same_original_label": true,
+      "near_target_sky": false,
+      "same_run": true,
+      "temporal_null": [],
+      "coverage_nights": [],
+      "interior_pool": 0,
+      "endpoint_family_count": 82,
+      "best_endpoint_rms_arcsec": 0.1422764680492195,
+      "max_035": 0,
+      "max_075": 0,
+      "nearest_interiors": [],
+      "one_state_held": []
+    },
+    {
+      "labels": [
+        "H444018",
+        "H465700"
+      ],
+      "mjd": [
+        57038.61735750001,
+        57043.625016666665
+      ],
+      "same_original_label": false,
+      "near_target_sky": false,
+      "same_run": true,
+      "temporal_null": [],
+      "coverage_nights": [
+        57038,
+        57041
+      ],
+      "interior_pool": 1,
+      "endpoint_family_count": 95,
+      "best_endpoint_rms_arcsec": 0.12321590006527455,
+      "max_035": 1,
+      "max_075": 1,
+      "nearest_interiors": [
+        {
+          "id": "H444019",
+          "night": 57041,
+          "rms_arcsec": 0.21116715128632593
+        }
+      ],
+      "one_state_held": [
+        {
+          "id": "H444019",
+          "night": 57041,
+          "rms_arcsec": 0.21116715128632593
+        }
+      ],
+      "best_state": {
+        "state": [
+          -39.033286714600806,
+          22.21075400478809,
+          2.8432968694139165,
+          0.0002937163904027345,
+          -0.0026105641592571996,
+          -0.00037521519354468855
+        ],
+        "reference_tdb_mjd": 57038.55236759691,
+        "training_rms_arcsec": 0.12351698463959056,
+        "radius_au": 45.0,
+        "radial_fraction": -0.425
+      }
+    },
+    {
+      "labels": [
+        "H449293",
+        "H474398"
+      ],
+      "mjd": [
+        57038.637277500005,
+        57043.618429999995
+      ],
+      "same_original_label": false,
+      "near_target_sky": true,
+      "same_run": true,
+      "temporal_null": [],
+      "coverage_nights": [],
+      "interior_pool": 0,
+      "endpoint_family_count": 71,
+      "best_endpoint_rms_arcsec": 0.29771182612141134,
+      "max_035": 0,
+      "max_075": 0,
+      "nearest_interiors": [],
+      "one_state_held": []
+    },
+    {
+      "labels": [
+        "H455602",
+        "H444131"
+      ],
+      "mjd": [
+        57039.409824999995,
+        57043.611515
+      ],
+      "same_original_label": false,
+      "near_target_sky": false,
+      "same_run": false,
+      "temporal_null": [],
+      "coverage_nights": [
+        57041
+      ],
+      "interior_pool": 0,
+      "endpoint_family_count": 95,
+      "best_endpoint_rms_arcsec": 0.1775149063758392,
+      "max_035": 0,
+      "max_075": 0,
+      "nearest_interiors": [],
+      "one_state_held": []
+    },
+    {
+      "labels": [
+        "H273962",
+        "H273967"
+      ],
+      "mjd": [
+        57781.542302857146,
+        57786.409552
+      ],
+      "same_original_label": false,
+      "near_target_sky": false,
+      "same_run": false,
+      "temporal_null": [],
+      "coverage_nights": [],
+      "interior_pool": 0,
+      "endpoint_family_count": 83,
+      "best_endpoint_rms_arcsec": 0.1961387938875529,
+      "max_035": 0,
+      "max_075": 0,
+      "nearest_interiors": [],
+      "one_state_held": []
+    },
+    {
+      "labels": [
+        "H319914",
+        "H319915"
+      ],
+      "mjd": [
+        57781.546422499996,
+        57786.407900000006
+      ],
+      "same_original_label": false,
+      "near_target_sky": false,
+      "same_run": false,
+      "temporal_null": [],
+      "coverage_nights": [],
+      "interior_pool": 0,
+      "endpoint_family_count": 89,
+      "best_endpoint_rms_arcsec": 0.14952450043631801,
+      "max_035": 0,
+      "max_075": 0,
+      "nearest_interiors": [],
+      "one_state_held": []
+    },
+    {
+      "labels": [
+        "H289805",
+        "H289805"
+      ],
+      "mjd": [
+        57781.55493666666,
+        57786.51736666667
+      ],
+      "same_original_label": true,
+      "near_target_sky": false,
+      "same_run": false,
+      "temporal_null": [],
+      "coverage_nights": [],
+      "interior_pool": 0,
+      "endpoint_family_count": 85,
+      "best_endpoint_rms_arcsec": 0.2080941885949318,
+      "max_035": 0,
+      "max_075": 0,
+      "nearest_interiors": [],
+      "one_state_held": []
+    },
+    {
+      "labels": [
+        "H307598",
+        "H290816"
+      ],
+      "mjd": [
+        57781.555920000006,
+        57786.489521999996
+      ],
+      "same_original_label": false,
+      "near_target_sky": false,
+      "same_run": false,
+      "temporal_null": [],
+      "coverage_nights": [],
+      "interior_pool": 0,
+      "endpoint_family_count": 84,
+      "best_endpoint_rms_arcsec": 0.2511742698158549,
+      "max_035": 0,
+      "max_075": 0,
+      "nearest_interiors": [],
+      "one_state_held": []
+    }
+  ]
+}

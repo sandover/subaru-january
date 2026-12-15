@@ -1,0 +1,503 @@
+{
+  "2018-11-20": {
+    "raw_selected": "OMEGA.2018-11-20T07:44:51.442",
+    "lineage": [
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065",
+        "https://dataportal.eso.org/dataPortal/file/ADP.2024-12-16T08:02:33.065",
+        null,
+        null,
+        "#this",
+        "Requested file",
+        "image/fits",
+        "1500626880",
+        "KiDS_DR5.0_156.4_-3.5_i2_sci.fits",
+        "SCIENCE.IMAGE",
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065",
+        null,
+        "ADP.2024-12-16T08:02:33.065_soda",
+        null,
+        "#cutout",
+        "Cutout of #this (SODA-sync)",
+        "image/fits",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065",
+        "https://dataportal.eso.org/dataPortal/file/ADP.2024-12-16T08:02:33.066",
+        null,
+        null,
+        "#auxiliary",
+        "Ancillary file associated to the requested file",
+        "application/fits",
+        "1500621120",
+        "KiDS_DR5.0_156.4_-3.5_i2_wei.fits",
+        "ANCILLARY.WEIGHTMAP",
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:33.066"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065",
+        "https://dataportal.eso.org/dataPortal/file/ADP.2024-12-16T08:02:33.067",
+        null,
+        null,
+        "#auxiliary",
+        "Ancillary file associated to the requested file",
+        "application/fits",
+        "375157440",
+        "KiDS_DR5.0_156.4_-3.5_i2_msk.fits",
+        "ANCILLARY.MASK",
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:33.067"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065",
+        "https://dataportal.eso.org/dataPortal/file/OMEGA.2018-11-20T07:25:54.220",
+        null,
+        null,
+        "#progenitor",
+        "File used to generate the requested file (processing provenance)",
+        "application/x-fits-hcompress",
+        "262028160",
+        null,
+        null,
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?OMEGA.2018-11-20T07:25:54.220"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065",
+        "https://dataportal.eso.org/dataPortal/file/OMEGA.2018-11-20T07:30:38.480",
+        null,
+        null,
+        "#progenitor",
+        "File used to generate the requested file (processing provenance)",
+        "application/x-fits-hcompress",
+        "260965440",
+        null,
+        null,
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?OMEGA.2018-11-20T07:30:38.480"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065",
+        "https://dataportal.eso.org/dataPortal/file/OMEGA.2018-11-20T07:35:22.761",
+        null,
+        null,
+        "#progenitor",
+        "File used to generate the requested file (processing provenance)",
+        "application/x-fits-hcompress",
+        "259119360",
+        null,
+        null,
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?OMEGA.2018-11-20T07:35:22.761"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065",
+        "https://dataportal.eso.org/dataPortal/file/OMEGA.2018-11-20T07:40:07.281",
+        null,
+        null,
+        "#progenitor",
+        "File used to generate the requested file (processing provenance)",
+        "application/x-fits-hcompress",
+        "256901760",
+        null,
+        null,
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?OMEGA.2018-11-20T07:40:07.281"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065",
+        "https://dataportal.eso.org/dataPortal/file/OMEGA.2018-11-20T07:44:51.442",
+        null,
+        null,
+        "#progenitor",
+        "File used to generate the requested file (processing provenance)",
+        "application/x-fits-hcompress",
+        "255447360",
+        null,
+        null,
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?OMEGA.2018-11-20T07:44:51.442"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065",
+        "https://dataportal.eso.org/dataPortal/file/ADP.2024-12-16T08:02:33.068",
+        null,
+        null,
+        "#derivation",
+        "Science product derived from the requested file",
+        "application/fits",
+        "36843840",
+        "KiDS_DR5.0_156.4_-3.5_i2_src.fits",
+        "SCIENCE.SRCTBL",
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:33.068"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065",
+        "https://dataportal.eso.org/dataPortal/file/ADP.2025-03-12T10:03:42.827",
+        null,
+        null,
+        "#derivation",
+        "Science product derived from the requested file",
+        "application/fits",
+        "129951360",
+        "KiDS_DR5.0_156.4_-3.5_ugri1i2ZYJHKs_cat.fits",
+        "SCIENCE.CATALOGTILE",
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2025-03-12T10:03:42.827"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065",
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:33.065&eso_download=data_documentation",
+        null,
+        null,
+        "http://archive.eso.org/rdf/datalink/eso#data_documentation",
+        "Release description of the collection the requested file belongs to",
+        "application/pdf",
+        "1000000",
+        null,
+        null,
+        null
+      ]
+    ],
+    "science_image": "ADP.2024-12-16T08:02:33.065",
+    "frozen_sky": [
+      [
+        157.1562542550871,
+        -3.869955504513836
+      ],
+      [
+        156.9479713422343,
+        -3.6836337375329244
+      ],
+      [
+        157.0603363736811,
+        -3.7841140823157504
+      ]
+    ],
+    "cutouts": [
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.065&CIRCLE=157.15625426+-3.86995550+0.015",
+        "error": "non-FITS cutout"
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.066&CIRCLE=157.15625426+-3.86995550+0.015",
+        "error": "non-FITS cutout"
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.067&CIRCLE=157.15625426+-3.86995550+0.015",
+        "error": "non-FITS cutout"
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.065&CIRCLE=156.94797134+-3.68363374+0.015",
+        "file": "2018-11-20-1-science.fits",
+        "bytes": 1010880
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.066&CIRCLE=156.94797134+-3.68363374+0.015",
+        "error": "non-FITS cutout"
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.067&CIRCLE=156.94797134+-3.68363374+0.015",
+        "error": "non-FITS cutout"
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.065&CIRCLE=157.06033637+-3.78411408+0.015",
+        "error": "non-FITS cutout"
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.066&CIRCLE=157.06033637+-3.78411408+0.015",
+        "error": "non-FITS cutout"
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.067&CIRCLE=157.06033637+-3.78411408+0.015",
+        "error": "non-FITS cutout"
+      }
+    ]
+  },
+  "2018-11-24": {
+    "raw_selected": "OMEGA.2018-11-24T08:01:53.206",
+    "lineage": [
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085",
+        "https://dataportal.eso.org/dataPortal/file/ADP.2024-12-16T08:02:33.085",
+        null,
+        null,
+        "#this",
+        "Requested file",
+        "image/fits",
+        "1499483520",
+        "KiDS_DR5.0_157.4_-3.5_i2_sci.fits",
+        "SCIENCE.IMAGE",
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085",
+        null,
+        "ADP.2024-12-16T08:02:33.085_soda",
+        null,
+        "#cutout",
+        "Cutout of #this (SODA-sync)",
+        "image/fits",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085",
+        "https://dataportal.eso.org/dataPortal/file/ADP.2024-12-16T08:02:33.086",
+        null,
+        null,
+        "#auxiliary",
+        "Ancillary file associated to the requested file",
+        "application/fits",
+        "1499477760",
+        "KiDS_DR5.0_157.4_-3.5_i2_wei.fits",
+        "ANCILLARY.WEIGHTMAP",
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:33.086"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085",
+        "https://dataportal.eso.org/dataPortal/file/ADP.2024-12-16T08:02:33.087",
+        null,
+        null,
+        "#auxiliary",
+        "Ancillary file associated to the requested file",
+        "application/fits",
+        "374872320",
+        "KiDS_DR5.0_157.4_-3.5_i2_msk.fits",
+        "ANCILLARY.MASK",
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:33.087"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085",
+        "https://dataportal.eso.org/dataPortal/file/OMEGA.2018-11-24T07:42:55.684",
+        null,
+        null,
+        "#progenitor",
+        "File used to generate the requested file (processing provenance)",
+        "application/x-fits-hcompress",
+        "264216960",
+        null,
+        null,
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?OMEGA.2018-11-24T07:42:55.684"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085",
+        "https://dataportal.eso.org/dataPortal/file/OMEGA.2018-11-24T07:47:40.134",
+        null,
+        null,
+        "#progenitor",
+        "File used to generate the requested file (processing provenance)",
+        "application/x-fits-hcompress",
+        "263462400",
+        null,
+        null,
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?OMEGA.2018-11-24T07:47:40.134"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085",
+        "https://dataportal.eso.org/dataPortal/file/OMEGA.2018-11-24T07:52:24.406",
+        null,
+        null,
+        "#progenitor",
+        "File used to generate the requested file (processing provenance)",
+        "application/x-fits-hcompress",
+        "262987200",
+        null,
+        null,
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?OMEGA.2018-11-24T07:52:24.406"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085",
+        "https://dataportal.eso.org/dataPortal/file/OMEGA.2018-11-24T07:57:08.696",
+        null,
+        null,
+        "#progenitor",
+        "File used to generate the requested file (processing provenance)",
+        "application/x-fits-hcompress",
+        "262025280",
+        null,
+        null,
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?OMEGA.2018-11-24T07:57:08.696"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085",
+        "https://dataportal.eso.org/dataPortal/file/OMEGA.2018-11-24T08:01:53.206",
+        null,
+        null,
+        "#progenitor",
+        "File used to generate the requested file (processing provenance)",
+        "application/x-fits-hcompress",
+        "261515520",
+        null,
+        null,
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?OMEGA.2018-11-24T08:01:53.206"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085",
+        "https://dataportal.eso.org/dataPortal/file/ADP.2024-12-16T08:02:33.088",
+        null,
+        null,
+        "#derivation",
+        "Science product derived from the requested file",
+        "application/fits",
+        "41601600",
+        "KiDS_DR5.0_157.4_-3.5_i2_src.fits",
+        "SCIENCE.SRCTBL",
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:33.088"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085",
+        "https://dataportal.eso.org/dataPortal/file/ADP.2025-03-12T10:03:42.863",
+        null,
+        null,
+        "#derivation",
+        "Science product derived from the requested file",
+        "application/fits",
+        "177744960",
+        "KiDS_DR5.0_157.4_-3.5_ugri1i2ZYJHKs_cat.fits",
+        "SCIENCE.CATALOGTILE",
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2025-03-12T10:03:42.863"
+      ],
+      [
+        "ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085",
+        "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:33.085&eso_download=data_documentation",
+        null,
+        null,
+        "http://archive.eso.org/rdf/datalink/eso#data_documentation",
+        "Release description of the collection the requested file belongs to",
+        "application/pdf",
+        "1000000",
+        null,
+        null,
+        null
+      ]
+    ],
+    "science_image": "ADP.2024-12-16T08:02:33.085",
+    "frozen_sky": [
+      [
+        157.18619364000517,
+        -3.9155405821689437
+      ],
+      [
+        156.97573488174197,
+        -3.726611554179064
+      ],
+      [
+        157.0892632694146,
+        -3.828489211264167
+      ]
+    ],
+    "cutouts": [
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.085&CIRCLE=157.18619364+-3.91554058+0.015",
+        "file": "2018-11-24-0-science.fits",
+        "bytes": 1175040
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.086&CIRCLE=157.18619364+-3.91554058+0.015",
+        "error": "non-FITS cutout"
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.087&CIRCLE=157.18619364+-3.91554058+0.015",
+        "error": "non-FITS cutout"
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.085&CIRCLE=156.97573488+-3.72661155+0.015",
+        "file": "2018-11-24-1-science.fits",
+        "bytes": 1175040
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.086&CIRCLE=156.97573488+-3.72661155+0.015",
+        "error": "non-FITS cutout"
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.087&CIRCLE=156.97573488+-3.72661155+0.015",
+        "error": "non-FITS cutout"
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.085&CIRCLE=157.08926327+-3.82848921+0.015",
+        "file": "2018-11-24-2-science.fits",
+        "bytes": 1175040
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.086&CIRCLE=157.08926327+-3.82848921+0.015",
+        "error": "non-FITS cutout"
+      },
+      {
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.087&CIRCLE=157.08926327+-3.82848921+0.015",
+        "error": "non-FITS cutout"
+      }
+    ]
+  },
+  "native_header_requests": {
+    "OMEGA.2018-11-20T07:25:54.220": {
+      "url": "https://archive.eso.org/hdr?DpId=OMEGA.2018-11-20T07:25:54.220",
+      "complete": true,
+      "bytes": 122658
+    },
+    "OMEGA.2018-11-20T07:30:38.480": {
+      "url": "https://archive.eso.org/hdr?DpId=OMEGA.2018-11-20T07:30:38.480",
+      "complete": true,
+      "bytes": 122656
+    },
+    "OMEGA.2018-11-20T07:35:22.761": {
+      "url": "https://archive.eso.org/hdr?DpId=OMEGA.2018-11-20T07:35:22.761",
+      "complete": true,
+      "bytes": 122658
+    },
+    "OMEGA.2018-11-20T07:40:07.281": {
+      "url": "https://archive.eso.org/hdr?DpId=OMEGA.2018-11-20T07:40:07.281",
+      "complete": true,
+      "bytes": 122656
+    },
+    "OMEGA.2018-11-20T07:44:51.442": {
+      "url": "https://archive.eso.org/hdr?DpId=OMEGA.2018-11-20T07:44:51.442",
+      "complete": true,
+      "bytes": 122658
+    },
+    "OMEGA.2018-11-24T07:42:55.684": {
+      "url": "https://archive.eso.org/hdr?DpId=OMEGA.2018-11-24T07:42:55.684",
+      "complete": true,
+      "bytes": 122657
+    },
+    "OMEGA.2018-11-24T07:47:40.134": {
+      "url": "https://archive.eso.org/hdr?DpId=OMEGA.2018-11-24T07:47:40.134",
+      "complete": true,
+      "bytes": 122655
+    },
+    "OMEGA.2018-11-24T07:52:24.406": {
+      "url": "https://archive.eso.org/hdr?DpId=OMEGA.2018-11-24T07:52:24.406",
+      "complete": true,
+      "bytes": 122657
+    },
+    "OMEGA.2018-11-24T07:57:08.696": {
+      "url": "https://archive.eso.org/hdr?DpId=OMEGA.2018-11-24T07:57:08.696",
+      "complete": true,
+      "bytes": 122655
+    },
+    "OMEGA.2018-11-24T08:01:53.206": {
+      "url": "https://archive.eso.org/hdr?DpId=OMEGA.2018-11-24T08:01:53.206",
+      "complete": true,
+      "bytes": 122657
+    }
+  },
+  "older_same_sky_i1": [
+    {
+      "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.081&CIRCLE=157.18619364+-3.91554058+0.015",
+      "file": "2018-11-24-0-stationary.fits",
+      "bytes": 1175040
+    },
+    {
+      "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.081&CIRCLE=156.97573488+-3.72661155+0.015",
+      "file": "2018-11-24-1-stationary.fits",
+      "bytes": 1175040
+    },
+    {
+      "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2024-12-16T08%3A02%3A33.081&CIRCLE=157.08926327+-3.82848921+0.015",
+      "file": "2018-11-24-2-stationary.fits",
+      "bytes": 1175040
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+[
+  {
+    "file": "vista-one.fits.fz",
+    "archive_id": "VCAM.2015-01-16T08:20:56.127",
+    "utc_mid": "2015-01-16T08:21:56.127",
+    "sha256": "23f1919e8c2741b974df1b814da45013c87341c8dce2bf63fe393d5b274ebead",
+    "band": "Y",
+    "exptime": 120.0,
+    "family_ra": [
+      149.4964340915005,
+      149.49745279814627
+    ],
+    "family_dec": [
+      1.386935858209513,
+      1.3875860026440379
+    ],
+    "finite_pixels": null,
+    "nearest": [
+      {
+        "name": "DET1.CHIP4",
+        "shape": [
+          2048,
+          2048
+        ],
+        "family_best_edge": -2468.9476069559914,
+        "family_on_detector": 0,
+        "family_active": 0
+      },
+      {
+        "name": "DET1.CHIP8",
+        "shape": [
+          2048,
+          2048
+        ],
+        "family_best_edge": -2468.9476069559914,
+        "family_on_detector": 0,
+        "family_active": 0
+      }
+    ]
+  },
+  {
+    "file": "vista-two.fits.fz",
+    "archive_id": "VCAM.2015-01-16T07:44:24.734",
+    "utc_mid": "2015-01-16T07:45:24.734",
+    "sha256": "e153cd78694c2dc8defd003d4195de0bcb0ee0361e2d931990b6811231a7ea7a",
+    "band": "Y",
+    "exptime": 120.0,
+    "family_ra": [
+      149.4968900750718,
+      149.49791857849783
+    ],
+    "family_dec": [
+      1.386887945070583,
+      1.3875471246472073
+    ],
+    "finite_pixels": null,
+    "nearest": [
+      {
+        "name": "DET1.CHIP4",
+        "shape": [
+          2048,
+          2048
+        ],
+        "family_best_edge": -2370.1966846515425,
+        "family_on_detector": 0,
+        "family_active": 0
+      },
+      {
+        "name": "DET1.CHIP8",
+        "shape": [
+          2048,
+          2048
+        ],
+        "family_best_edge": -2370.1966846515425,
+        "family_on_detector": 0,
+        "family_active": 0
+      }
+    ]
+  },
+  {
+    "file": "vista-three.fits.fz",
+    "archive_id": "VCAM.2015-01-16T08:51:51.196",
+    "utc_mid": "2015-01-16T08:52:51.196",
+    "sha256": "6399f25dc616610c24ef815d7e2314d3e8a6aad05df1f601763fcf784e2b0d71",
+    "band": "Y",
+    "exptime": 120.0,
+    "family_ra": [
+      149.49604829864663,
+      149.497058824883
+    ],
+    "family_dec": [
+      1.3869764599965597,
+      1.3876189745110366
+    ],
+    "finite_pixels": null,
+    "nearest": [
+      {
+        "name": "DET1.CHIP4",
+        "shape": [
+          2048,
+          2048
+        ],
+        "family_best_edge": -2561.5701471023995,
+        "family_on_detector": 0,
+        "family_active": 0
+      },
+      {
+        "name": "DET1.CHIP8",
+        "shape": [
+          2048,
+          2048
+        ],
+        "family_best_edge": -2561.5701471023995,
+        "family_on_detector": 0,
+        "family_active": 0
+      }
+    ]
+  },
+  {
+    "file": "ps1-57024-53507.fits",
+    "archive_id": "ps1-57024-53507",
+    "utc_mid": "2015-01-02T12:50:53.226",
+    "sha256": "b273fe7ddc15d75c62b71613cdece874dbaf2431e4769f780bc436a6a8a58d5c",
+    "band": "i",
+    "exptime": 45.0,
+    "family_ra": [
+      149.71348753531757,
+      149.72707312392586
+    ],
+    "family_dec": [
+      1.3726133090343255,
+      1.383553623835522
+    ],
+    "finite_pixels": 0,
+    "nearest": [
+      {
+        "name": "PRIMARY",
+        "shape": [
+          480,
+          480
+        ],
+        "family_best_edge": 233.18320782446426,
+        "family_on_detector": 582,
+        "family_active": 0
+      }
+    ]
+  },
+  {
+    "file": "ps1-57024-54787.fits",
+    "archive_id": "ps1-57024-54787",
+    "utc_mid": "2015-01-02T13:09:18.921",
+    "sha256": "e5d821f3cbcb71d054b78470d5a9136e5d1e12e37d1b4d1d18a026e0394d3a12",
+    "band": "i",
+    "exptime": 45.0,
+    "family_ra": [
+      149.71331031748622,
+      149.72687511730157
+    ],
+    "family_dec": [
+      1.372615867844803,
+      1.3835409381618238
+    ],
+    "finite_pixels": 0,
+    "nearest": [
+      {
+        "name": "PRIMARY",
+        "shape": [
+          480,
+          480
+        ],
+        "family_best_edge": 233.33570018505998,
+        "family_on_detector": 582,
+        "family_active": 0
+      }
+    ]
+  },
+  {
+    "file": "ps1-57024-56071.fits",
+    "archive_id": "ps1-57024-56071",
+    "utc_mid": "2015-01-02T13:27:47.591",
+    "sha256": "7c90959b30dc4ed55d1a2a16795ac7ed8becc2ff10254e62198d6c67e41e86aa",
+    "band": "i",
+    "exptime": 45.0,
+    "family_ra": [
+      149.71313251214158,
+      149.7266765065379
+    ],
+    "family_dec": [
+      1.3726184476463794,
+      1.383528239610455
+    ],
+    "finite_pixels": 0,
+    "nearest": [
+      {
+        "name": "PRIMARY",
+        "shape": [
+          480,
+          480
+        ],
+        "family_best_edge": 233.54578601265166,
+        "family_on_detector": 582,
+        "family_active": 0
+      }
+    ]
+  },
+  {
+    "file": "ps1-57024-57359.fits",
+    "archive_id": "ps1-57024-57359",
+    "utc_mid": "2015-01-02T13:46:21.088",
+    "sha256": "20fcd28a66ecc8f62d8c6575cc1a7edaaae34f2a95112b4b6b79ea5889d692db",
+    "band": "i",
+    "exptime": 45.0,
+    "family_ra": [
+      149.71295385641915,
+      149.7264769818796
+    ],
+    "family_dec": [
+      1.3726210528693215,
+      1.3835155071539962
+    ],
+    "finite_pixels": 0,
+    "nearest": [
+      {
+        "name": "PRIMARY",
+        "shape": [
+          480,
+          480
+        ],
+        "family_best_edge": 235.96755257038967,
+        "family_on_detector": 582,
+        "family_active": 0
+      }
+    ]
+  }
+]

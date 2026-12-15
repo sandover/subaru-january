@@ -1,0 +1,470 @@
+{
+  "orbit_count": 52951,
+  "sources": {
+    "Distant.txt": {
+      "rows": 9557,
+      "sha256": "2e52e1264b32f8447aaca683a316903e0678040f761923cd54b8773dbec8912c",
+      "counts": {
+        "valid": 9557
+      }
+    },
+    "Unusual.txt": {
+      "rows": 43413,
+      "sha256": "1d155749893d5c556f967d85b3c521e7c8dabbedc3d23d194343c122661d29ed",
+      "counts": {
+        "valid": 43413,
+        "duplicate_designations": 19
+      }
+    }
+  },
+  "candidates": {
+    "H442305": {
+      "closest": [
+        {
+          "packed": "K17E53P",
+          "name": "2017 EP53",
+          "source": "Distant.txt",
+          "uncertainty": "4",
+          "arc": "2014-2019",
+          "n_observations": "49",
+          "epoch_tt": 61200,
+          "a": 48.2201341,
+          "e": 0.2720634,
+          "angles": [
+            169.67417,
+            25.86861,
+            279.3055
+          ],
+          "anomaly": 47.07392,
+          "motion": 0.00294348,
+          "obs_span": "20190405",
+          "night_rms_arcsec": [
+            710.6254073749445,
+            724.9097726507196,
+            729.5894710219131
+          ],
+          "worst_arcsec": 729.5894710219131,
+          "min_heliocentric_au": 39.114521343936595
+        },
+        {
+          "packed": "z2084",
+          "name": "(612084) 1999 CF119",
+          "source": "Distant.txt",
+          "uncertainty": "2",
+          "arc": "1999-2026",
+          "n_observations": "285",
+          "epoch_tt": 61200,
+          "a": 89.7699109,
+          "e": 0.5690338,
+          "angles": [
+            303.3542,
+            19.68831,
+            199.97864
+          ],
+          "anomaly": 6.65087,
+          "motion": 0.0011588,
+          "obs_span": "20260513",
+          "night_rms_arcsec": [
+            1061.9627605809483,
+            1034.1469061323096,
+            1025.40720204852
+          ],
+          "worst_arcsec": 1061.9627605809483,
+          "min_heliocentric_au": 38.827424323488664
+        },
+        {
+          "packed": "K17FN2T",
+          "name": "2017 FT232",
+          "source": "Distant.txt",
+          "uncertainty": "4",
+          "arc": "2014-2018",
+          "n_observations": "113",
+          "epoch_tt": 61200,
+          "a": 45.6090781,
+          "e": 0.1679431,
+          "angles": [
+            289.23288,
+            14.12013,
+            242.84699
+          ],
+          "anomaly": 358.34949,
+          "motion": 0.00319983,
+          "obs_span": "20180117",
+          "night_rms_arcsec": [
+            1146.8616205808871,
+            1145.4092266841744,
+            1144.9082579843023
+          ],
+          "worst_arcsec": 1146.8616205808871,
+          "min_heliocentric_au": 38.32053689264428
+        }
+      ],
+      "worst_night_under_120": 0,
+      "nearest_per_night_arcsec": [
+        710.6254073749445,
+        724.9097726507196,
+        729.5894710219131
+      ]
+    },
+    "H423669": {
+      "closest": [
+        {
+          "packed": "K15Fn4Z",
+          "name": "2015 FZ494",
+          "source": "Distant.txt",
+          "uncertainty": "8",
+          "arc": "62 days",
+          "n_observations": "23",
+          "epoch_tt": 61200,
+          "a": 69.8212918,
+          "e": 0.509424,
+          "angles": [
+            181.07212,
+            27.33969,
+            339.1363
+          ],
+          "anomaly": 12.31231,
+          "motion": 0.00168936,
+          "obs_span": "20150519",
+          "night_rms_arcsec": [
+            285.82513209381636,
+            311.05067686069583,
+            383.66282232710137
+          ],
+          "worst_arcsec": 383.66282232710137,
+          "min_heliocentric_au": 34.89529047119121
+        },
+        {
+          "packed": "K15Fu2W",
+          "name": "2015 FW562",
+          "source": "Distant.txt",
+          "uncertainty": "9",
+          "arc": "7 days",
+          "n_observations": "9",
+          "epoch_tt": 61200,
+          "a": 61.3123781,
+          "e": 0.2735121,
+          "angles": [
+            268.11055,
+            0.89924,
+            271.20321
+          ],
+          "anomaly": 8.55552,
+          "motion": 0.00205297,
+          "obs_span": "20150325",
+          "night_rms_arcsec": [
+            419.3262866051258,
+            423.48320196535826,
+            434.1646995970419
+          ],
+          "worst_arcsec": 434.1646995970419,
+          "min_heliocentric_au": 44.54279127591836
+        },
+        {
+          "packed": "K15Fv4R",
+          "name": "2015 FR574",
+          "source": "Distant.txt",
+          "uncertainty": "9",
+          "arc": "7 days",
+          "n_observations": "11",
+          "epoch_tt": 61200,
+          "a": 32.2182013,
+          "e": 0.1033288,
+          "angles": [
+            351.33574,
+            5.95542,
+            335.36916
+          ],
+          "anomaly": 241.66257,
+          "motion": 0.00538955,
+          "obs_span": "20150325",
+          "night_rms_arcsec": [
+            391.17079688022125,
+            409.2110468325836,
+            464.18001154043475
+          ],
+          "worst_arcsec": 464.18001154043475,
+          "min_heliocentric_au": 34.907693792797396
+        }
+      ],
+      "worst_night_under_120": 0,
+      "nearest_per_night_arcsec": [
+        285.82513209381636,
+        311.05067686069583,
+        383.66282232710137
+      ]
+    },
+    "H452918": {
+      "closest": [
+        {
+          "packed": "K15OJ4L",
+          "name": "2015 OL194",
+          "source": "Distant.txt",
+          "uncertainty": "9",
+          "arc": "8 days",
+          "n_observations": "10",
+          "epoch_tt": 61200,
+          "a": 61.6604075,
+          "e": 0.4326707,
+          "angles": [
+            185.77076,
+            22.59929,
+            152.76189
+          ],
+          "anomaly": 7.38392,
+          "motion": 0.00203561,
+          "obs_span": "20150723",
+          "night_rms_arcsec": [
+            283.6002777618753,
+            308.4530595848966,
+            314.3046351127425
+          ],
+          "worst_arcsec": 314.3046351127425,
+          "min_heliocentric_au": 34.98806612109034
+        },
+        {
+          "packed": "K15N45C",
+          "name": "2015 NC45",
+          "source": "Distant.txt",
+          "uncertainty": "7",
+          "arc": "2014-2015",
+          "n_observations": "23",
+          "epoch_tt": 61200,
+          "a": 68.7881323,
+          "e": 0.3525953,
+          "angles": [
+            325.79407,
+            38.94483,
+            12.54818
+          ],
+          "anomaly": 8.66067,
+          "motion": 0.00172756,
+          "obs_span": "20150722",
+          "night_rms_arcsec": [
+            1858.460851730323,
+            1796.1715320843723,
+            1786.2587526665016
+          ],
+          "worst_arcsec": 1858.460851730323,
+          "min_heliocentric_au": 44.56172744649591
+        },
+        {
+          "packed": "K15N44D",
+          "name": "2015 ND44",
+          "source": "Distant.txt",
+          "uncertainty": "9",
+          "arc": "8 days",
+          "n_observations": "22",
+          "epoch_tt": 61200,
+          "a": 113.4854921,
+          "e": 0.6229291,
+          "angles": [
+            229.18857,
+            10.93507,
+            112.00878
+          ],
+          "anomaly": 2.77966,
+          "motion": 0.00081526,
+          "obs_span": "20150723",
+          "night_rms_arcsec": [
+            2059.232228902239,
+            2053.783903865352,
+            2052.6143379620726
+          ],
+          "worst_arcsec": 2059.232228902239,
+          "min_heliocentric_au": 42.80815211504827
+        }
+      ],
+      "worst_night_under_120": 0,
+      "nearest_per_night_arcsec": [
+        283.6002777618753,
+        308.4530595848966,
+        314.3046351127425
+      ]
+    },
+    "H443133": {
+      "closest": [
+        {
+          "packed": "_FB00Al",
+          "name": "2015 BS646",
+          "source": "Distant.txt",
+          "uncertainty": "9",
+          "arc": "5 days",
+          "n_observations": "9",
+          "epoch_tt": 61200,
+          "a": 35.2624747,
+          "e": 0.1024738,
+          "angles": [
+            317.22617,
+            38.49106,
+            3.3606
+          ],
+          "anomaly": 215.773,
+          "motion": 0.0047069,
+          "obs_span": "20150121",
+          "night_rms_arcsec": [
+            658.8753575173984,
+            657.6756574154434,
+            655.002997450367,
+            653.60235885846,
+            652.2689150691452
+          ],
+          "worst_arcsec": 658.8753575173984,
+          "min_heliocentric_au": 38.75740958805553
+        },
+        {
+          "packed": "K16Eb0Z",
+          "name": "2016 EZ370",
+          "source": "Distant.txt",
+          "uncertainty": "5",
+          "arc": "2015-2017",
+          "n_observations": "51",
+          "epoch_tt": 61200,
+          "a": 51.8282838,
+          "e": 0.289004,
+          "angles": [
+            195.23271,
+            13.82179,
+            294.90346
+          ],
+          "anomaly": 21.3359,
+          "motion": 0.00264152,
+          "obs_span": "20170202",
+          "night_rms_arcsec": [
+            1219.10336947105,
+            1225.5726717713355,
+            1242.4453259231607,
+            1251.0786039677946,
+            1261.219781473079
+          ],
+          "worst_arcsec": 1261.219781473079,
+          "min_heliocentric_au": 37.325796432666756
+        },
+        {
+          "packed": "K17E64O",
+          "name": "2017 EO64",
+          "source": "Distant.txt",
+          "uncertainty": "6",
+          "arc": "2015-2018",
+          "n_observations": "37",
+          "epoch_tt": 61200,
+          "a": 41.0181255,
+          "e": 0.0645117,
+          "angles": [
+            184.09781,
+            17.1091,
+            154.39894
+          ],
+          "anomaly": 184.89531,
+          "motion": 0.00375181,
+          "obs_span": "20180117",
+          "night_rms_arcsec": [
+            1622.800858835598,
+            1630.6314920811374,
+            1650.9011262452873,
+            1661.1230011058483,
+            1673.0194849512454
+          ],
+          "worst_arcsec": 1673.0194849512454,
+          "min_heliocentric_au": 43.62349422323712
+        }
+      ],
+      "worst_night_under_120": 0,
+      "nearest_per_night_arcsec": [
+        658.8753575173984,
+        657.6756574154434,
+        655.002997450367,
+        653.60235885846,
+        652.2689150691452
+      ]
+    },
+    "H376397": {
+      "closest": [
+        {
+          "packed": "K15Fn0F",
+          "name": "2015 FF490",
+          "source": "Distant.txt",
+          "uncertainty": "9",
+          "arc": "66 days",
+          "n_observations": "20",
+          "epoch_tt": 61200,
+          "a": 37.7662524,
+          "e": 0.1507902,
+          "angles": [
+            179.65068,
+            9.07629,
+            73.80227
+          ],
+          "anomaly": 320.32186,
+          "motion": 0.00424667,
+          "obs_span": "20150523",
+          "night_rms_arcsec": [
+            578.9710507305339,
+            378.23265787539543,
+            195.53613674421638
+          ],
+          "worst_arcsec": 578.9710507305339,
+          "min_heliocentric_au": 35.34921083861598
+        },
+        {
+          "packed": "K15Fn0G",
+          "name": "2015 FG490",
+          "source": "Distant.txt",
+          "uncertainty": "9",
+          "arc": "11 days",
+          "n_observations": "18",
+          "epoch_tt": 61200,
+          "a": 45.0523094,
+          "e": 0.0982238,
+          "angles": [
+            21.86554,
+            0.59423,
+            107.37392
+          ],
+          "anomaly": 56.33267,
+          "motion": 0.00325933,
+          "obs_span": "20150329",
+          "night_rms_arcsec": [
+            204.69791864036995,
+            392.98189387556,
+            982.0111554797728
+          ],
+          "worst_arcsec": 982.0111554797728,
+          "min_heliocentric_au": 42.039343399394596
+        },
+        {
+          "packed": "K15Fu2X",
+          "name": "2015 FX562",
+          "source": "Distant.txt",
+          "uncertainty": "9",
+          "arc": "7 days",
+          "n_observations": "11",
+          "epoch_tt": 61200,
+          "a": 38.7632363,
+          "e": 0.1038433,
+          "angles": [
+            88.01957,
+            0.42059,
+            263.70023
+          ],
+          "anomaly": 207.3919,
+          "motion": 0.00408389,
+          "obs_span": "20150325",
+          "night_rms_arcsec": [
+            1090.0351863346075,
+            1014.4208540093289,
+            1056.1946190318988
+          ],
+          "worst_arcsec": 1090.0351863346075,
+          "min_heliocentric_au": 42.73129901213665
+        }
+      ],
+      "worst_night_under_120": 0,
+      "nearest_per_night_arcsec": [
+        204.69791864036995,
+        378.23265787539543,
+        195.53613674421638
+      ]
+    }
+  }
+}

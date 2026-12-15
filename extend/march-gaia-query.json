@@ -1,0 +1,4 @@
+{
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync?LANG=ADQL&REQUEST=doQuery&FORMAT=csv&QUERY=SELECT+TOP+2500+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%0AFROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2C+CIRCLE%28%27ICRS%27%2C150.26%2C0.28%2C0.24%29%29%0AAND+phot_g_mean_mag+BETWEEN+15+AND+20.5",
+  "query": "SELECT TOP 2500 source_id,ra,dec,pmra,pmdec,phot_g_mean_mag\nFROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec), CIRCLE('ICRS',150.26,0.28,0.24))\nAND phot_g_mean_mag BETWEEN 15 AND 20.5"
+}

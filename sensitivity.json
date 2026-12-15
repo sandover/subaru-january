@@ -1,0 +1,512 @@
+[
+  {
+    "sha256": "755d51bdededd96704c8980b854d3e87b5beeb3209546d2ce861a430ed4a041b",
+    "reference_count": 33,
+    "frames": [
+      {
+        "visit": "17942",
+        "usable": true,
+        "reported": true,
+        "mjd": 57038.59893046296,
+        "score": 6.651191711425781,
+        "mag5": 25.03420467661586,
+        "response": 0.5160025675121583
+      },
+      {
+        "visit": "17960",
+        "usable": true,
+        "reported": true,
+        "mjd": 57038.63309174769,
+        "score": 6.0988545417785645,
+        "mag5": 25.404150158438824,
+        "response": 0.7254876912973994
+      },
+      {
+        "visit": "17970",
+        "usable": true,
+        "reported": true,
+        "mjd": 57038.65138859954,
+        "score": 5.093286037445068,
+        "mag5": 25.14220070984619,
+        "response": 0.5699677300274331
+      },
+      {
+        "visit": "17978",
+        "usable": false,
+        "center_valid": false,
+        "control_count": 197
+      }
+    ],
+    "groups": {
+      "all": {
+        "reversed_score": 4.796093623000675,
+        "visits": [
+          "17942",
+          "17960",
+          "17970"
+        ],
+        "count": 208,
+        "span_minutes": 75.53971666842699,
+        "score": 8.833567136902005,
+        "stationary": 4.8253485490126495,
+        "at_least_as_high": 0,
+        "positive": 3,
+        "mag5": 25.658132419353176,
+        "gaussian_recovery": {
+          "23": 208,
+          "24": 207,
+          "24.6": 207,
+          "25": 207,
+          "26": 13
+        }
+      },
+      "reported": {
+        "reversed_score": 4.796093623000675,
+        "visits": [
+          "17942",
+          "17960",
+          "17970"
+        ],
+        "count": 208,
+        "span_minutes": 75.53971666842699,
+        "score": 8.833567136902005,
+        "stationary": 4.8253485490126495,
+        "at_least_as_high": 0,
+        "positive": 3,
+        "mag5": 25.658132419353176,
+        "gaussian_recovery": {
+          "23": 208,
+          "24": 207,
+          "24.6": 207,
+          "25": 207,
+          "26": 13
+        }
+      }
+    }
+  },
+  {
+    "sha256": "5c4ba22309f0830d42cc1be3186c0a7599c207ae050df35949537900095b3e3b",
+    "reference_count": 24,
+    "frames": [
+      {
+        "visit": "18196",
+        "usable": false,
+        "center_valid": false,
+        "control_count": 206
+      },
+      {
+        "visit": "18198",
+        "usable": false,
+        "center_valid": false,
+        "control_count": 204
+      },
+      {
+        "visit": "18200",
+        "usable": false,
+        "center_valid": false,
+        "control_count": 166
+      },
+      {
+        "visit": "18202",
+        "usable": false,
+        "center_valid": false,
+        "control_count": 197
+      },
+      {
+        "visit": "18204",
+        "usable": false,
+        "center_valid": false,
+        "control_count": 212
+      }
+    ],
+    "groups": {}
+  },
+  {
+    "sha256": "cfd09c58bd67f217dd9eea3a3aa4ca768205abf31e0c92f705b65f4b791d2a25",
+    "reference_count": 32,
+    "frames": [
+      {
+        "visit": "18846",
+        "usable": false,
+        "center_valid": false,
+        "control_count": 108
+      },
+      {
+        "visit": "18848",
+        "usable": true,
+        "reported": true,
+        "mjd": 57041.39672690972,
+        "score": 2.180598497390747,
+        "mag5": 24.42238912395613,
+        "response": 0.29371466632463367
+      },
+      {
+        "visit": "18850",
+        "usable": true,
+        "reported": false,
+        "mjd": 57041.40130082754,
+        "score": 2.2449123859405518,
+        "mag5": 24.543771714065826,
+        "response": 0.32845714061447767
+      },
+      {
+        "visit": "18852",
+        "usable": true,
+        "reported": true,
+        "mjd": 57041.405847002316,
+        "score": 5.034874439239502,
+        "mag5": 24.635013552446846,
+        "response": 0.35725261224198085
+      },
+      {
+        "visit": "18854",
+        "usable": true,
+        "reported": true,
+        "mjd": 57041.41042730903,
+        "score": 3.8049967288970947,
+        "mag5": 24.4925605283374,
+        "response": 0.3133244173520388
+      }
+    ],
+    "groups": {
+      "all": {
+        "reversed_score": 3.174735064278095,
+        "visits": [
+          "18848",
+          "18850",
+          "18852",
+          "18854"
+        ],
+        "count": 240,
+        "span_minutes": 19.72857500310056,
+        "score": 5.955755564689056,
+        "stationary": 4.830705455589871,
+        "at_least_as_high": 0,
+        "positive": 4,
+        "mag5": 25.156231103917786,
+        "gaussian_recovery": {
+          "23": 240,
+          "24": 240,
+          "24.6": 240,
+          "25": 182,
+          "26": 0
+        }
+      },
+      "additional": {
+        "reversed_score": 2.2449123231436072,
+        "visits": [
+          "18850"
+        ],
+        "count": 244,
+        "span_minutes": 0.0,
+        "score": 2.2449123231436072,
+        "stationary": 2.2449123231436072,
+        "at_least_as_high": 5,
+        "positive": 1,
+        "mag5": 24.54377172623188,
+        "gaussian_recovery": {
+          "23": 244,
+          "24": 244,
+          "24.6": 91,
+          "25": 12,
+          "26": 0
+        }
+      },
+      "reported": {
+        "reversed_score": 4.3210512127453455,
+        "visits": [
+          "18848",
+          "18852",
+          "18854"
+        ],
+        "count": 240,
+        "span_minutes": 19.72857500310056,
+        "score": 6.342779416829898,
+        "stationary": 5.5273876989342945,
+        "at_least_as_high": 0,
+        "positive": 3,
+        "mag5": 25.086674029368584,
+        "gaussian_recovery": {
+          "23": 240,
+          "24": 240,
+          "24.6": 240,
+          "25": 165,
+          "26": 1
+        }
+      }
+    }
+  },
+  {
+    "sha256": "af41d3c637fe6aa1be9ee863c9cd24a9f9bad67cda8026a5ec7ab844a33c6327",
+    "reference_count": 27,
+    "frames": [
+      {
+        "visit": "19192",
+        "usable": true,
+        "reported": true,
+        "mjd": 57042.394531516205,
+        "score": 5.82174015045166,
+        "mag5": 26.157587164681885,
+        "response": 1.4521279410971153
+      },
+      {
+        "visit": "19194",
+        "usable": true,
+        "reported": true,
+        "mjd": 57042.39934537616,
+        "score": 6.784743785858154,
+        "mag5": 26.26823234993222,
+        "response": 1.6079143867967192
+      },
+      {
+        "visit": "19196",
+        "usable": true,
+        "reported": true,
+        "mjd": 57042.40415701389,
+        "score": 5.824550628662109,
+        "mag5": 26.149825574931818,
+        "response": 1.441784108285733
+      },
+      {
+        "visit": "19198",
+        "usable": true,
+        "reported": true,
+        "mjd": 57042.40897099537,
+        "score": 5.33966588973999,
+        "mag5": 26.205815124850627,
+        "response": 1.5180848783398808
+      }
+    ],
+    "groups": {
+      "all": {
+        "reversed_score": 7.396342574573228,
+        "visits": [
+          "19192",
+          "19194",
+          "19196",
+          "19198"
+        ],
+        "count": 215,
+        "span_minutes": 20.79284999636002,
+        "score": 11.454617833601157,
+        "stationary": 10.551746216151471,
+        "at_least_as_high": 0,
+        "positive": 4,
+        "mag5": 26.905834770593856,
+        "gaussian_recovery": {
+          "23": 215,
+          "24": 215,
+          "24.6": 215,
+          "25": 215,
+          "26": 215
+        }
+      },
+      "reported": {
+        "reversed_score": 7.396342574573228,
+        "visits": [
+          "19192",
+          "19194",
+          "19196",
+          "19198"
+        ],
+        "count": 215,
+        "span_minutes": 20.79284999636002,
+        "score": 11.454617833601157,
+        "stationary": 10.551746216151471,
+        "at_least_as_high": 0,
+        "positive": 4,
+        "mag5": 26.905834770593856,
+        "gaussian_recovery": {
+          "23": 215,
+          "24": 215,
+          "24.6": 215,
+          "25": 215,
+          "26": 215
+        }
+      }
+    }
+  },
+  {
+    "sha256": "6b300ab2751cc02457594fae461cc7e42964a35c0dfaef8c739cbdb51baf15be",
+    "reference_count": 26,
+    "frames": [
+      {
+        "visit": "19678",
+        "usable": true,
+        "reported": true,
+        "mjd": 57043.583916574076,
+        "score": 9.761500358581543,
+        "mag5": 26.02025166620083,
+        "response": 1.2795895641534156
+      },
+      {
+        "visit": "19692",
+        "usable": true,
+        "reported": true,
+        "mjd": 57043.609788125,
+        "score": 6.613663196563721,
+        "mag5": 25.700130796668017,
+        "response": 0.9528451395906127
+      },
+      {
+        "visit": "19706",
+        "usable": true,
+        "reported": false,
+        "mjd": 57043.635719890044,
+        "score": 2.857530355453491,
+        "mag5": 24.69429201068805,
+        "response": 0.3773000093325262
+      },
+      {
+        "visit": "19720",
+        "usable": true,
+        "reported": false,
+        "mjd": 57043.6615751794,
+        "score": 4.197059154510498,
+        "mag5": 24.742239884860936,
+        "response": 0.3943355826866172
+      }
+    ],
+    "groups": {
+      "all": {
+        "reversed_score": 1.4941034759371854,
+        "visits": [
+          "19678",
+          "19692",
+          "19706",
+          "19720"
+        ],
+        "count": 120,
+        "span_minutes": 111.82839166838676,
+        "score": 11.104358061620736,
+        "stationary": 1.0292596456224874,
+        "at_least_as_high": 0,
+        "positive": 4,
+        "mag5": 26.160426658826182,
+        "gaussian_recovery": {
+          "23": 120,
+          "24": 120,
+          "24.6": 120,
+          "25": 120,
+          "26": 97
+        }
+      },
+      "additional": {
+        "reversed_score": -0.3857693465839061,
+        "visits": [
+          "19706",
+          "19720"
+        ],
+        "count": 120,
+        "span_minutes": 37.231616674689576,
+        "score": 5.805155671989311,
+        "stationary": 1.6158581477862695,
+        "at_least_as_high": 0,
+        "positive": 2,
+        "mag5": 25.25701100158104,
+        "gaussian_recovery": {
+          "23": 120,
+          "24": 119,
+          "24.6": 118,
+          "25": 104,
+          "26": 5
+        }
+      },
+      "reported": {
+        "reversed_score": -0.6244465250545109,
+        "visits": [
+          "19678",
+          "19692"
+        ],
+        "count": 244,
+        "span_minutes": 37.25503333378583,
+        "score": 11.478401342601257,
+        "stationary": 0.27226992228604185,
+        "at_least_as_high": 1,
+        "positive": 2,
+        "mag5": 26.23206276278899,
+        "gaussian_recovery": {
+          "23": 244,
+          "24": 244,
+          "24.6": 243,
+          "25": 243,
+          "26": 209
+        }
+      }
+    }
+  },
+  {
+    "sha256": "e90e7da139ceea57e5c046722bde8d6e9f0d25457323b52cb3d67ef0fd8846d3",
+    "reference_count": 23,
+    "frames": [
+      {
+        "visit": "22624",
+        "usable": true,
+        "reported": false,
+        "mjd": 57049.57639605324,
+        "score": 0.7991024255752563,
+        "mag5": 24.30161608178273,
+        "response": 0.2627945935891049
+      },
+      {
+        "visit": "22640",
+        "usable": false,
+        "center_valid": false,
+        "control_count": 48
+      },
+      {
+        "visit": "22656",
+        "usable": true,
+        "reported": false,
+        "mjd": 57049.63659637731,
+        "score": 0.7743261456489563,
+        "mag5": 23.886066171123687,
+        "response": 0.17922412665703832
+      }
+    ],
+    "groups": {
+      "all": {
+        "reversed_score": 1.3232103751843494,
+        "visits": [
+          "22624",
+          "22656"
+        ],
+        "count": 209,
+        "span_minutes": 86.6884666623082,
+        "score": 0.897301691477613,
+        "stationary": -0.4396443187079594,
+        "at_least_as_high": 34,
+        "positive": 2,
+        "mag5": 24.371830124189845,
+        "gaussian_recovery": {
+          "23": 209,
+          "24": 207,
+          "24.6": 31,
+          "25": 3,
+          "26": 0
+        }
+      },
+      "additional": {
+        "reversed_score": 1.3232103751843494,
+        "visits": [
+          "22624",
+          "22656"
+        ],
+        "count": 209,
+        "span_minutes": 86.6884666623082,
+        "score": 0.897301691477613,
+        "stationary": -0.4396443187079594,
+        "at_least_as_high": 34,
+        "positive": 2,
+        "mag5": 24.371830124189845,
+        "gaussian_recovery": {
+          "23": 209,
+          "24": 207,
+          "24.6": 31,
+          "25": 3,
+          "26": 0
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,1551 @@
+{
+  "available_candidates": 73,
+  "selected": [
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.1125833333333,
+      "EXPNUM": 395305,
+      "FWHM": null,
+      "dec_center": 2.21375,
+      "DATE-OBS": "2015-01-07T05:49:57.678379",
+      "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+      "md5sum": "ec85e9cfe72ffa4735edaedb7aeb0154",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_055212_ooi_r_v1.fits.fz",
+      "exposure": 85.0,
+      "utc_mid": "2015-01-07T05:50:40.178",
+      "target": [
+        149.6470197550625,
+        1.3806264117843354
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 55.22039696304531,
+          "y": -63.98291797588396,
+          "edge": -63.98291797588396,
+          "best_family_edge": 18.458742145629326,
+          "family_states_on_chip": 147,
+          "zp": 30.049,
+          "seeing": 4.717444,
+          "photdepth": null,
+          "file": "395305-N29.fits.fz",
+          "status": "downloaded"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 55.22039696304531,
+          "y": -63.98291797588396,
+          "edge": -63.98291797588396,
+          "best_family_edge": 18.458742145629326,
+          "family_states_on_chip": 147,
+          "zp": 30.049,
+          "seeing": 4.717444,
+          "photdepth": null,
+          "file": "395305-N29.fits.fz",
+          "status": "downloaded"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2304.88126440551,
+          "y": 2061.3279266008967,
+          "edge": -259.88126440551014,
+          "best_family_edge": -254.47299149334685,
+          "family_states_on_chip": 0,
+          "zp": 30.049,
+          "seeing": 4.765562,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.1130833333333,
+      "EXPNUM": 395306,
+      "FWHM": null,
+      "dec_center": 2.2141111111111114,
+      "DATE-OBS": "2015-01-07T05:51:50.815972",
+      "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+      "md5sum": "7e23f0cf5814c87047bde3d93b70f0a0",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_055404_ooi_r_v1.fits.fz",
+      "exposure": 85.0,
+      "utc_mid": "2015-01-07T05:52:33.316",
+      "target": [
+        149.6469994980861,
+        1.3806263632656781
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 59.94346913637563,
+          "y": -70.96210904744909,
+          "edge": -70.96210904744909,
+          "best_family_edge": 11.461774406626139,
+          "family_states_on_chip": 86,
+          "zp": 30.049,
+          "seeing": 4.639181,
+          "photdepth": null,
+          "file": "395306-N29.fits.fz",
+          "status": "downloaded"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 59.94346913637563,
+          "y": -70.96210904744909,
+          "edge": -70.96210904744909,
+          "best_family_edge": 11.461774406626139,
+          "family_states_on_chip": 86,
+          "zp": 30.049,
+          "seeing": 4.639181,
+          "photdepth": null,
+          "file": "395306-N29.fits.fz",
+          "status": "downloaded"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2309.6069288776644,
+          "y": 2054.347925833881,
+          "edge": -264.60692887766436,
+          "best_family_edge": -259.19978021149336,
+          "family_states_on_chip": 0,
+          "zp": 30.049,
+          "seeing": 4.68426,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11316666666664,
+      "EXPNUM": 395307,
+      "FWHM": null,
+      "dec_center": 2.2139722222222225,
+      "DATE-OBS": "2015-01-07T05:53:43.566460",
+      "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+      "md5sum": "7fbd0812e34f578290bd51c4d854f6b5",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_055559_ooi_r_v1.fits.fz",
+      "exposure": 85.0,
+      "utc_mid": "2015-01-07T05:54:26.066",
+      "target": [
+        149.64697930811127,
+        1.3806263151355405
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 58.0058832718255,
+          "y": -72.19932265160774,
+          "edge": -72.19932265160774,
+          "best_family_edge": 10.20615771190913,
+          "family_states_on_chip": 74,
+          "zp": 30.011,
+          "seeing": 4.997662,
+          "photdepth": null,
+          "file": "395307-N29.fits.fz",
+          "status": "downloaded"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 58.0058832718255,
+          "y": -72.19932265160774,
+          "edge": -72.19932265160774,
+          "best_family_edge": 10.20615771190913,
+          "family_states_on_chip": 74,
+          "zp": 30.011,
+          "seeing": 4.997662,
+          "photdepth": null,
+          "file": "395307-N29.fits.fz",
+          "status": "downloaded"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2307.6668720204734,
+          "y": 2053.1111172554506,
+          "edge": -262.6668720204734,
+          "best_family_edge": -257.26102802556625,
+          "family_states_on_chip": 0,
+          "zp": 30.011,
+          "seeing": 4.988325,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11262499999998,
+      "EXPNUM": 395308,
+      "FWHM": null,
+      "dec_center": 2.215361111111111,
+      "DATE-OBS": "2015-01-07T05:55:36.821098",
+      "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+      "md5sum": "ce3e1364fdaec4974a7aa74230471c0a",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_055751_ooi_r_v1.fits.fz",
+      "exposure": 85.0,
+      "utc_mid": "2015-01-07T05:56:19.321",
+      "target": [
+        149.64695902556952,
+        1.3806262670134921
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 77.01339606827099,
+          "y": -65.50063893265452,
+          "edge": -65.50063893265452,
+          "best_family_edge": 16.88793032216457,
+          "family_states_on_chip": 135,
+          "zp": 30.042,
+          "seeing": 4.73191,
+          "photdepth": null,
+          "file": "395308-N29.fits.fz",
+          "status": "downloaded"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 77.01339606827099,
+          "y": -65.50063893265452,
+          "edge": -65.50063893265452,
+          "best_family_edge": 16.88793032216457,
+          "family_states_on_chip": 135,
+          "zp": 30.042,
+          "seeing": 4.73191,
+          "photdepth": null,
+          "file": "395308-N29.fits.fz",
+          "status": "downloaded"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2326.6967810527563,
+          "y": 2059.806559219684,
+          "edge": -281.69678105275625,
+          "best_family_edge": -276.29193278419734,
+          "family_states_on_chip": 0,
+          "zp": 30.042,
+          "seeing": 4.783876,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11283333333333,
+      "EXPNUM": 395309,
+      "FWHM": null,
+      "dec_center": 2.216277777777778,
+      "DATE-OBS": "2015-01-07T05:57:30.415901",
+      "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+      "md5sum": "2e16b9289cf60577aaf311a363c16fb4",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_055943_ooi_r_v1.fits.fz",
+      "exposure": 85.0,
+      "utc_mid": "2015-01-07T05:58:12.916",
+      "target": [
+        149.6469386798334,
+        1.3806262189713912
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 90.22854159083667,
+          "y": -68.49676957565545,
+          "edge": -68.49676957565545,
+          "best_family_edge": 13.876645985015973,
+          "family_states_on_chip": 107,
+          "zp": 30.071,
+          "seeing": 4.49591,
+          "photdepth": null,
+          "file": "395309-N29.fits.fz",
+          "status": "downloaded"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 90.22854159083667,
+          "y": -68.49676957565545,
+          "edge": -68.49676957565545,
+          "best_family_edge": 13.876645985015973,
+          "family_states_on_chip": 107,
+          "zp": 30.071,
+          "seeing": 4.49591,
+          "photdepth": null,
+          "file": "395309-N29.fits.fz",
+          "status": "downloaded"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2339.9252437676682,
+          "y": 2056.8081155801387,
+          "edge": -294.92524376766823,
+          "best_family_edge": -289.52153014953956,
+          "family_states_on_chip": 0,
+          "zp": 30.071,
+          "seeing": 4.554098,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11249999999998,
+      "EXPNUM": 395310,
+      "FWHM": null,
+      "dec_center": 2.2175000000000002,
+      "DATE-OBS": "2015-01-07T05:59:22.693806",
+      "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+      "md5sum": "6b523951e5f809828a8d9e259b5d4d10",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_060138_ooi_r_v1.fits.fz",
+      "exposure": 85.0,
+      "utc_mid": "2015-01-07T06:00:05.194",
+      "target": [
+        149.64691856775536,
+        1.3806261717069317
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 106.59708908755223,
+          "y": -64.34921182952912,
+          "edge": -64.34921182952912,
+          "best_family_edge": 18.005807258368247,
+          "family_states_on_chip": 143,
+          "zp": 30.053,
+          "seeing": 4.629773,
+          "photdepth": null,
+          "file": "395310-N29.fits.fz",
+          "status": "downloaded"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 106.59708908755223,
+          "y": -64.34921182952912,
+          "edge": -64.34921182952912,
+          "best_family_edge": 18.005807258368247,
+          "family_states_on_chip": 143,
+          "zp": 30.053,
+          "seeing": 4.629773,
+          "photdepth": null,
+          "file": "395310-N29.fits.fz",
+          "status": "downloaded"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2356.3133424306334,
+          "y": 2060.952934328652,
+          "edge": -311.3133424306334,
+          "best_family_edge": -305.9106852784548,
+          "family_states_on_chip": 0,
+          "zp": 30.053,
+          "seeing": 4.66692,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11283333333333,
+      "EXPNUM": 395311,
+      "FWHM": null,
+      "dec_center": 2.2158888888888892,
+      "DATE-OBS": "2015-01-07T06:01:14.986756",
+      "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+      "md5sum": "2a153e51df1edd06b7bf4b5570cf7fb3",
+      "archive_filename": "/net/archive/pipeline/Q20150110/DEC14B/20150103/c4d_150107_060330_ooi_r_v1.fits.fz",
+      "exposure": 85.0,
+      "utc_mid": "2015-01-07T06:01:57.487",
+      "target": [
+        149.64689845081594,
+        1.3806261246552203
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 84.75155311753615,
+          "y": -69.29611082979723,
+          "edge": -69.29611082979723,
+          "best_family_edge": 13.041588593019041,
+          "family_states_on_chip": 101,
+          "zp": 30.105,
+          "seeing": 4.087387,
+          "photdepth": null,
+          "file": "395311-N29.fits.fz",
+          "status": "downloaded"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 84.75155311753615,
+          "y": -69.29611082979723,
+          "edge": -69.29611082979723,
+          "best_family_edge": 13.041588593019041,
+          "family_states_on_chip": 101,
+          "zp": 30.105,
+          "seeing": 4.087387,
+          "photdepth": null,
+          "file": "395311-N29.fits.fz",
+          "status": "downloaded"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2334.441827152227,
+          "y": 2056.0097625560797,
+          "edge": -289.4418271522268,
+          "best_family_edge": -284.0406140010009,
+          "family_states_on_chip": 0,
+          "zp": 30.105,
+          "seeing": 4.086674,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11341666666664,
+      "EXPNUM": 395312,
+      "FWHM": null,
+      "dec_center": 2.214777777777778,
+      "DATE-OBS": "2015-01-07T06:03:08.349391",
+      "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+      "md5sum": "2d8361aa47d89be4f3b396fbf3b0fa21",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_060524_ooi_r_v1.fits.fz",
+      "exposure": 85.0,
+      "utc_mid": "2015-01-07T06:03:50.849",
+      "target": [
+        149.64687814007848,
+        1.3806260773772954
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 69.39944958168878,
+          "y": -77.49723978990859,
+          "edge": -77.49723978990859,
+          "best_family_edge": 4.822169101678409,
+          "family_states_on_chip": 30,
+          "zp": 30.077,
+          "seeing": 4.448062,
+          "photdepth": null,
+          "file": "395312-N29.fits.fz",
+          "status": "downloaded"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 69.39944958168878,
+          "y": -77.49723978990859,
+          "edge": -77.49723978990859,
+          "best_family_edge": 4.822169101678409,
+          "family_states_on_chip": 30,
+          "zp": 30.077,
+          "seeing": 4.448062,
+          "photdepth": null,
+          "file": "395312-N29.fits.fz",
+          "status": "downloaded"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2319.070325467387,
+          "y": 2047.8113214056316,
+          "edge": -274.0703254673872,
+          "best_family_edge": -268.67062706429033,
+          "family_states_on_chip": 0,
+          "zp": 30.077,
+          "seeing": 4.497615,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11404166666665,
+      "EXPNUM": 395313,
+      "FWHM": null,
+      "dec_center": 2.213305555555556,
+      "DATE-OBS": "2015-01-07T06:05:01.408676",
+      "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+      "md5sum": "75e5cfcb066d333bc965d49a1971c949",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_060717_ooi_r_v1.fits.fz",
+      "exposure": 85.0,
+      "utc_mid": "2015-01-07T06:05:43.909",
+      "target": [
+        149.64685788155296,
+        1.3806260304477571
+      ],
+      "coverage": [],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 49.07229440008748,
+          "y": -86.56703927158547,
+          "edge": -86.56703927158547,
+          "best_family_edge": -4.266400124872814,
+          "family_states_on_chip": 0,
+          "zp": 30.057,
+          "seeing": 4.798307,
+          "photdepth": null
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2298.719130024252,
+          "y": 2038.7449303249139,
+          "edge": -253.71913002425208,
+          "best_family_edge": -248.32093566284948,
+          "family_states_on_chip": 0,
+          "zp": 30.057,
+          "seeing": 4.840184,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11341666666664,
+      "EXPNUM": 395314,
+      "FWHM": null,
+      "dec_center": 2.213416666666667,
+      "DATE-OBS": "2015-01-07T06:06:54.678749",
+      "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+      "md5sum": "0a4dbd774c40ab86ade2b492fb4bb37e",
+      "archive_filename": "/net/archive/pipeline/Q20150110/DEC14B/20150103/c4d_150107_061222_ooi_i_v1.fits.fz",
+      "exposure": 280.0,
+      "utc_mid": "2015-01-07T06:09:14.679",
+      "target": [
+        149.64682010912713,
+        1.3806259435502273
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 52.280504485717444,
+          "y": -76.10366846866086,
+          "edge": -76.10366846866086,
+          "best_family_edge": 6.1831537100937055,
+          "family_states_on_chip": 42,
+          "zp": 30.5225,
+          "seeing": 4.546086,
+          "photdepth": null,
+          "file": "395314-N29.fits.fz",
+          "status": "downloaded"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 52.280504485717444,
+          "y": -76.10366846866086,
+          "edge": -76.10366846866086,
+          "best_family_edge": 6.1831537100937055,
+          "family_states_on_chip": 42,
+          "zp": 30.5225,
+          "seeing": 4.546086,
+          "photdepth": null,
+          "file": "395314-N29.fits.fz",
+          "status": "downloaded"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2301.8428838930295,
+          "y": 2049.234342093095,
+          "edge": -256.84288389302947,
+          "best_family_edge": -251.44901333475627,
+          "family_states_on_chip": 0,
+          "zp": 30.5225,
+          "seeing": 4.516736,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.1130833333333,
+      "EXPNUM": 395315,
+      "FWHM": null,
+      "dec_center": 2.2140833333333334,
+      "DATE-OBS": "2015-01-07T06:12:02.415440",
+      "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+      "md5sum": "ecf80fa7caffabc91013070c8292241b",
+      "archive_filename": "/net/archive/pipeline/Q20150110/DEC14B/20150103/c4d_150107_061733_ooi_i_v1.fits.fz",
+      "exposure": 280.0,
+      "utc_mid": "2015-01-07T06:14:22.415",
+      "target": [
+        149.64676494644607,
+        1.380625818052283
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 61.65632654725028,
+          "y": -72.37327621749539,
+          "edge": -72.37327621749539,
+          "best_family_edge": 9.866169369760051,
+          "family_states_on_chip": 72,
+          "zp": 30.222,
+          "seeing": 4.279745,
+          "photdepth": null,
+          "file": "395315-N29.fits.fz",
+          "status": "downloaded"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 61.65632654725028,
+          "y": -72.37327621749539,
+          "edge": -72.37327621749539,
+          "best_family_edge": 9.866169369760051,
+          "family_states_on_chip": 72,
+          "zp": 30.222,
+          "seeing": 4.279745,
+          "photdepth": null,
+          "file": "395315-N29.fits.fz",
+          "status": "downloaded"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2311.2293855199873,
+          "y": 2052.962224197212,
+          "edge": -266.2293855199873,
+          "best_family_edge": -260.8389148744168,
+          "family_states_on_chip": 0,
+          "zp": 30.222,
+          "seeing": 4.263259,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11304166666665,
+      "EXPNUM": 395316,
+      "FWHM": null,
+      "dec_center": 2.2132500000000004,
+      "DATE-OBS": "2015-01-07T06:17:10.187705",
+      "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+      "md5sum": "0b7fcf30db9a03548e5166af891570e4",
+      "archive_filename": "/net/archive/pipeline/Q20150110/DEC14B/20150103/c4d_150107_062238_ooi_i_v1.fits.fz",
+      "exposure": 280.0,
+      "utc_mid": "2015-01-07T06:19:30.188",
+      "target": [
+        149.64670976284938,
+        1.380625694170739
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 50.13670807980016,
+          "y": -72.77899463780152,
+          "edge": -72.77899463780152,
+          "best_family_edge": 9.411668660875371,
+          "family_states_on_chip": 69,
+          "zp": 30.0965,
+          "seeing": 4.187188,
+          "photdepth": null,
+          "file": "395316-N29.fits.fz",
+          "status": "downloaded"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 50.13670807980016,
+          "y": -72.77899463780152,
+          "edge": -72.77899463780152,
+          "best_family_edge": 9.411668660875371,
+          "family_states_on_chip": 69,
+          "zp": 30.0965,
+          "seeing": 4.187188,
+          "photdepth": null,
+          "file": "395316-N29.fits.fz",
+          "status": "downloaded"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2299.698359649078,
+          "y": 2052.559463081235,
+          "edge": -254.69835964907816,
+          "best_family_edge": -249.3114797882331,
+          "family_states_on_chip": 0,
+          "zp": 30.0965,
+          "seeing": 4.192094,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11229166666666,
+      "EXPNUM": 395317,
+      "FWHM": null,
+      "dec_center": 2.214527777777778,
+      "DATE-OBS": "2015-01-07T06:22:17.365948",
+      "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+      "md5sum": "5ef01f6cfc9d86d6f39282b595ae01a6",
+      "archive_filename": "/net/archive/pipeline/Q20150110/DEC14B/20150103/c4d_150107_062750_ooi_i_v1.fits.fz",
+      "exposure": 280.0,
+      "utc_mid": "2015-01-07T06:24:37.366",
+      "target": [
+        149.6466546718944,
+        1.3806255721497689
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 67.5822003284475,
+          "y": -62.77395380165092,
+          "edge": -62.77395380165092,
+          "best_family_edge": 19.36990449254838,
+          "family_states_on_chip": 156,
+          "zp": 30.508,
+          "seeing": 4.473086,
+          "photdepth": null,
+          "file": "395317-N29.fits.fz",
+          "status": "cached"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 67.5822003284475,
+          "y": -62.77395380165092,
+          "edge": -62.77395380165092,
+          "best_family_edge": 19.36990449254838,
+          "family_states_on_chip": 156,
+          "zp": 30.508,
+          "seeing": 4.473086,
+          "photdepth": null,
+          "file": "395317-N29.fits.fz",
+          "status": "cached"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2317.164750128831,
+          "y": 2062.5598200538093,
+          "edge": -272.1647501288312,
+          "best_family_edge": -266.78105580579904,
+          "family_states_on_chip": 0,
+          "zp": 30.508,
+          "seeing": 4.463927,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11275,
+      "EXPNUM": 395318,
+      "FWHM": null,
+      "dec_center": 2.212861111111111,
+      "DATE-OBS": "2015-01-07T06:27:25.075349",
+      "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+      "md5sum": "413de0ac0245ec070c37add7d12237d5",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_063313_ooi_z_v1.fits.fz",
+      "exposure": 300.0,
+      "utc_mid": "2015-01-07T06:29:55.075",
+      "target": [
+        149.64659767832862,
+        1.3806254476448812
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 45.60407444335831,
+          "y": -71.16363754454223,
+          "edge": -71.16363754454223,
+          "best_family_edge": 10.933247224817336,
+          "family_states_on_chip": 82,
+          "zp": 31.002,
+          "seeing": 4.491392,
+          "photdepth": null,
+          "file": "395318-N29.fits.fz",
+          "status": "downloaded"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 45.60407444335831,
+          "y": -71.16363754454223,
+          "edge": -71.16363754454223,
+          "best_family_edge": 10.933247224817336,
+          "family_states_on_chip": 82,
+          "zp": 31.002,
+          "seeing": 4.491392,
+          "photdepth": null,
+          "file": "395318-N29.fits.fz",
+          "status": "downloaded"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2295.203111939427,
+          "y": 2054.151295646203,
+          "edge": -250.2031119394269,
+          "best_family_edge": -244.8221446761204,
+          "family_states_on_chip": 0,
+          "zp": 31.002,
+          "seeing": 4.413844,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11149999999998,
+      "EXPNUM": 395319,
+      "FWHM": null,
+      "dec_center": 2.2143333333333337,
+      "DATE-OBS": "2015-01-07T06:32:52.665745",
+      "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+      "md5sum": "dac7279b942f1c6bae5c54b8f0e12e41",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_063840_ooi_z_v1.fits.fz",
+      "exposure": 300.0,
+      "utc_mid": "2015-01-07T06:35:22.666",
+      "target": [
+        149.64653889816344,
+        1.3806253210725312
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 66.10122874630221,
+          "y": -54.99120942468236,
+          "edge": -54.99120942468236,
+          "best_family_edge": 27.055278597067932,
+          "family_states_on_chip": 236,
+          "zp": 31.031,
+          "seeing": 4.356774,
+          "photdepth": null,
+          "file": "395319-N29.fits.fz",
+          "status": "cached"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 66.10122874630221,
+          "y": -54.99120942468236,
+          "edge": -54.99120942468236,
+          "best_family_edge": 27.055278597067932,
+          "family_states_on_chip": 236,
+          "zp": 31.031,
+          "seeing": 4.356774,
+          "photdepth": null,
+          "file": "395319-N29.fits.fz",
+          "status": "cached"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2315.72829784265,
+          "y": 2070.3175407556346,
+          "edge": -270.72829784265014,
+          "best_family_edge": -265.3506541721258,
+          "family_states_on_chip": 0,
+          "zp": 31.031,
+          "seeing": 4.243668,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.1122083333333,
+      "EXPNUM": 395320,
+      "FWHM": null,
+      "dec_center": 2.2129166666666666,
+      "DATE-OBS": "2015-01-07T06:38:19.765860",
+      "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+      "md5sum": "4636449e01a022b5781a0a54c23b2c6d",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_064407_ooi_z_v1.fits.fz",
+      "exposure": 300.0,
+      "utc_mid": "2015-01-07T06:40:49.766",
+      "target": [
+        149.64648019250046,
+        1.3806251965132943
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 46.574963286636105,
+          "y": -65.30291104800214,
+          "edge": -65.30291104800214,
+          "best_family_edge": 16.69239604072727,
+          "family_states_on_chip": 133,
+          "zp": 31.048,
+          "seeing": 4.091502,
+          "photdepth": null,
+          "file": "395320-N29.fits.fz",
+          "status": "cached"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 46.574963286636105,
+          "y": -65.30291104800214,
+          "edge": -65.30291104800214,
+          "best_family_edge": 16.69239604072727,
+          "family_states_on_chip": 133,
+          "zp": 31.048,
+          "seeing": 4.091502,
+          "photdepth": null,
+          "file": "395320-N29.fits.fz",
+          "status": "cached"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2296.1769712663313,
+          "y": 2060.011795778082,
+          "edge": -251.1769712663313,
+          "best_family_edge": -245.80320465449904,
+          "family_states_on_chip": 0,
+          "zp": 31.048,
+          "seeing": 4.100953,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.1117083333333,
+      "EXPNUM": 395321,
+      "FWHM": null,
+      "dec_center": 2.214138888888889,
+      "DATE-OBS": "2015-01-07T06:43:46.902531",
+      "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+      "md5sum": "650bcfb14bf52c9e8dd19fa372ba50a9",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_064938_ooi_z_v1.fits.fz",
+      "exposure": 300.0,
+      "utc_mid": "2015-01-07T06:46:16.903",
+      "target": [
+        149.64642146759783,
+        1.380625073758654
+      ],
+      "coverage": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 63.20298999171976,
+          "y": -59.55757711458809,
+          "edge": -59.55757711458809,
+          "best_family_edge": 22.38705618798391,
+          "family_states_on_chip": 185,
+          "zp": 31.06,
+          "seeing": 4.005325,
+          "photdepth": null,
+          "file": "395321-N29.fits.fz",
+          "status": "cached"
+        }
+      ],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 63.20298999171976,
+          "y": -59.55757711458809,
+          "edge": -59.55757711458809,
+          "best_family_edge": 22.38705618798391,
+          "family_states_on_chip": 185,
+          "zp": 31.06,
+          "seeing": 4.005325,
+          "photdepth": null,
+          "file": "395321-N29.fits.fz",
+          "status": "cached"
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2312.8252651606404,
+          "y": 2065.752193722882,
+          "edge": -267.82526516064036,
+          "best_family_edge": -262.4547286826669,
+          "family_states_on_chip": 0,
+          "zp": 31.06,
+          "seeing": 3.920731,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11441666666664,
+      "EXPNUM": 395339,
+      "FWHM": null,
+      "dec_center": 2.2125833333333333,
+      "DATE-OBS": "2015-01-07T07:48:38.874738",
+      "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+      "md5sum": "123670fe8af03c745dd112591a17e24d",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_075143_ooi_r_v1.fits.fz",
+      "exposure": 135.0,
+      "utc_mid": "2015-01-07T07:49:46.375",
+      "target": [
+        149.6457369554251,
+        1.3806237773299501
+      ],
+      "coverage": [],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 39.01964414212543,
+          "y": -110.1587447684803,
+          "edge": -110.1587447684803,
+          "best_family_edge": -28.82904383243622,
+          "family_states_on_chip": 0,
+          "zp": 30.539,
+          "seeing": 4.958125,
+          "photdepth": null
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2288.6493503776123,
+          "y": 2015.1557991656036,
+          "edge": -243.64935037761234,
+          "best_family_edge": -238.31918932499138,
+          "family_states_on_chip": 0,
+          "zp": 30.539,
+          "seeing": 5.074796,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11404166666665,
+      "EXPNUM": 395340,
+      "FWHM": null,
+      "dec_center": 2.214166666666667,
+      "DATE-OBS": "2015-01-07T07:51:20.804244",
+      "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+      "md5sum": "488e580704209d8a1283af8a41fddbf2",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_075426_ooi_r_v1.fits.fz",
+      "exposure": 135.0,
+      "utc_mid": "2015-01-07T07:52:28.304",
+      "target": [
+        149.64570784219177,
+        1.3806237276383586
+      ],
+      "coverage": [],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 60.530006779022,
+          "y": -105.35401425017092,
+          "edge": -105.35401425017092,
+          "best_family_edge": -24.048265737301552,
+          "family_states_on_chip": 0,
+          "zp": 30.564,
+          "seeing": 4.562477,
+          "photdepth": null
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2310.1832174421097,
+          "y": 2019.957018372831,
+          "edge": -265.1832174421097,
+          "best_family_edge": -259.85444306341105,
+          "family_states_on_chip": 0,
+          "zp": 30.564,
+          "seeing": 4.60355,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11445833333332,
+      "EXPNUM": 395341,
+      "FWHM": null,
+      "dec_center": 2.213027777777778,
+      "DATE-OBS": "2015-01-07T07:54:03.243212",
+      "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+      "md5sum": "dffb68cc86034a9698f29ec012d4e511",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_075707_ooi_r_v1.fits.fz",
+      "exposure": 135.0,
+      "utc_mid": "2015-01-07T07:55:10.743",
+      "target": [
+        149.645678636838,
+        1.3806236782346553
+      ],
+      "coverage": [],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 44.88522060710877,
+          "y": -111.37296845562612,
+          "edge": -111.37296845562612,
+          "best_family_edge": -30.09358680596303,
+          "family_states_on_chip": 0,
+          "zp": 30.535,
+          "seeing": 4.82724,
+          "photdepth": null
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2294.520404982856,
+          "y": 2013.940715037342,
+          "edge": -249.52040498285578,
+          "best_family_edge": -244.19352887419427,
+          "family_states_on_chip": 0,
+          "zp": 30.535,
+          "seeing": 4.8912,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.1149583333333,
+      "EXPNUM": 395342,
+      "FWHM": null,
+      "dec_center": 2.2130555555555556,
+      "DATE-OBS": "2015-01-07T07:56:46.255893",
+      "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+      "md5sum": "81761f24d449aa57aa92530072e4923e",
+      "archive_filename": "/net/archive/pipeline/Q20150110/DEC14B/20150103/c4d_150107_080055_ooi_i_v1.fits.fz",
+      "exposure": 200.0,
+      "utc_mid": "2015-01-07T07:58:26.256",
+      "target": [
+        149.64564348451245,
+        1.3806236193623873
+      ],
+      "coverage": [],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 46.752335948210636,
+          "y": -116.4307498359175,
+          "edge": -116.4307498359175,
+          "best_family_edge": -35.16081415452043,
+          "family_states_on_chip": 0,
+          "zp": 31.171,
+          "seeing": 4.770011,
+          "photdepth": null
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2296.295131499021,
+          "y": 2008.910575498626,
+          "edge": -251.29513149902095,
+          "best_family_edge": -245.9726267058204,
+          "family_states_on_chip": 0,
+          "zp": 31.171,
+          "seeing": 4.793539,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11416666666665,
+      "EXPNUM": 395343,
+      "FWHM": null,
+      "dec_center": 2.213611111111111,
+      "DATE-OBS": "2015-01-07T08:00:33.959161",
+      "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+      "md5sum": "b36be705521586649482dcc25b572b0a",
+      "archive_filename": "/net/archive/pipeline/Q20150110/DEC14B/20150103/c4d_150107_080444_ooi_i_v1.fits.fz",
+      "exposure": 200.0,
+      "utc_mid": "2015-01-07T08:02:13.959",
+      "target": [
+        149.64560254390963,
+        1.380623551610515
+      ],
+      "coverage": [],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 54.292509010412616,
+          "y": -106.73703780259184,
+          "edge": -106.73703780259184,
+          "best_family_edge": -25.50338056104384,
+          "family_states_on_chip": 0,
+          "zp": 31.214,
+          "seeing": 4.499496,
+          "photdepth": null
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2303.846441551704,
+          "y": 2018.6021629549996,
+          "edge": -258.8464415517042,
+          "best_family_edge": -253.52624957474382,
+          "family_states_on_chip": 0,
+          "zp": 31.214,
+          "seeing": 4.474226,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11416666666665,
+      "EXPNUM": 395344,
+      "FWHM": null,
+      "dec_center": 2.2126388888888893,
+      "DATE-OBS": "2015-01-07T08:04:22.214172",
+      "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+      "md5sum": "acf5b21e9a3b308507a0c43a172232d9",
+      "archive_filename": "/net/archive/pipeline/Q20150110/DEC14B/20150103/c4d_150107_080832_ooi_i_v1.fits.fz",
+      "exposure": 200.0,
+      "utc_mid": "2015-01-07T08:06:02.214",
+      "target": [
+        149.6455615037698,
+        1.380623484573842
+      ],
+      "coverage": [],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 40.8801238623423,
+          "y": -106.90107031499763,
+          "edge": -106.90107031499763,
+          "best_family_edge": -25.703977105237353,
+          "family_states_on_chip": 0,
+          "zp": 31.206,
+          "seeing": 4.516115,
+          "photdepth": null
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2290.4212846909845,
+          "y": 2018.4415494903828,
+          "edge": -245.42128469098452,
+          "best_family_edge": -240.103730643345,
+          "family_states_on_chip": 0,
+          "zp": 31.206,
+          "seeing": 4.574186,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11391666666665,
+      "EXPNUM": 395345,
+      "FWHM": null,
+      "dec_center": 2.2121944444444446,
+      "DATE-OBS": "2015-01-07T08:08:10.184045",
+      "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+      "md5sum": "0af16b32ae8bf725a6b6accf6950fbf1",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_081357_ooi_z_v1.fits.fz",
+      "exposure": 300.0,
+      "utc_mid": "2015-01-07T08:10:40.184",
+      "target": [
+        149.6455115248643,
+        1.38062340412666
+      ],
+      "coverage": [],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 36.197761144050524,
+          "y": -105.12434275344724,
+          "edge": -105.12434275344724,
+          "best_family_edge": -23.968191573973236,
+          "family_states_on_chip": 0,
+          "zp": 30.993,
+          "seeing": 4.820117,
+          "photdepth": null
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2285.7762809402902,
+          "y": 2020.1948217156737,
+          "edge": -240.77628094029023,
+          "best_family_edge": -235.46070865718502,
+          "family_states_on_chip": 0,
+          "zp": 30.993,
+          "seeing": 4.858118,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11266666666663,
+      "EXPNUM": 395346,
+      "FWHM": null,
+      "dec_center": 2.212888888888889,
+      "DATE-OBS": "2015-01-07T08:13:37.817377",
+      "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+      "md5sum": "19ef719b18825ab3004ed1d7d5021e5f",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_081929_ooi_z_v1.fits.fz",
+      "exposure": 300.0,
+      "utc_mid": "2015-01-07T08:16:07.817",
+      "target": [
+        149.64545261703228,
+        1.3806233109872899
+      ],
+      "coverage": [],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 45.559071862246036,
+          "y": -89.34509872614042,
+          "edge": -89.34509872614042,
+          "best_family_edge": -8.240431078427047,
+          "family_states_on_chip": 0,
+          "zp": 31.043,
+          "seeing": 4.266745,
+          "photdepth": null
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2295.1533262530247,
+          "y": 2035.9710827757701,
+          "edge": -250.15332625302472,
+          "best_family_edge": -244.84111157901725,
+          "family_states_on_chip": 0,
+          "zp": 31.043,
+          "seeing": 4.247486,
+          "photdepth": null
+        }
+      ]
+    },
+    {
+      "release_date": "2016-06-29",
+      "instrument": "decam",
+      "prod_type": "image",
+      "proposal": "2014B-0146",
+      "caldat": "2015-01-06",
+      "proc_type": "instcal",
+      "ra_center": 150.11279166666665,
+      "EXPNUM": 395347,
+      "FWHM": null,
+      "dec_center": 2.212388888888889,
+      "DATE-OBS": "2015-01-07T08:19:05.144287",
+      "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+      "md5sum": "0b4789c8e2771196e400de4c925531a9",
+      "archive_filename": "/net/archive/pipeline/Q20150111/DEC14B/20150103/c4d_150107_082452_ooi_z_v1.fits.fz",
+      "exposure": 300.0,
+      "utc_mid": "2015-01-07T08:21:35.144",
+      "target": [
+        149.64539376564835,
+        1.3806232197545407
+      ],
+      "coverage": [],
+      "nearest": [
+        {
+          "index": 59,
+          "ccd": "N29",
+          "x": 38.270813044907264,
+          "y": -91.61466031420943,
+          "edge": -91.61466031420943,
+          "best_family_edge": -10.560566039684115,
+          "family_states_on_chip": 0,
+          "zp": 31.025,
+          "seeing": 4.456853,
+          "photdepth": null
+        },
+        {
+          "index": 55,
+          "ccd": "N25",
+          "x": 2287.856389108185,
+          "y": 2033.7038051846534,
+          "edge": -242.85638910818489,
+          "best_family_edge": -237.5478063367991,
+          "family_states_on_chip": 0,
+          "zp": 31.025,
+          "seeing": 4.459502,
+          "photdepth": null
+        }
+      ]
+    }
+  ]
+}

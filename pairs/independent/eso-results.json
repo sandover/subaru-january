@@ -1,0 +1,37 @@
+[
+  {
+    "year": "2014",
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+18000+obs_id%2Cdp_id%2Cinstrument_name%2Cs_ra%2Cs_dec%2Ct_min%2Ct_max%2Ct_exptime%2C%0A+++++++++++++++dataproduct_type%2Cobs_collection+FROM+ivoa.ObsCore+WHERE+t_min+BETWEEN+56993+AND+57023%0A+++++++++++++++AND+instrument_name+IN+%28%27OMEGACAM%27%2C%27VIRCAM%27%2C%27FORS2%27%2C%27FORS1%27%2C%27HAWKI%27%2C%27MUSE%27%2C%27VIMOS%27%2C%27WFI%27%29+AND+t_exptime%3E%3D100%0A+++++++++++++++AND+s_ra+BETWEEN+148.7401+AND+151.0259%0A+++++++++++++++AND+s_dec+BETWEEN+0.3789+AND+2.5067",
+    "rows": 279,
+    "possible": []
+  },
+  {
+    "year": "2015",
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+18000+obs_id%2Cdp_id%2Cinstrument_name%2Cs_ra%2Cs_dec%2Ct_min%2Ct_max%2Ct_exptime%2C%0A+++++++++++++++dataproduct_type%2Cobs_collection+FROM+ivoa.ObsCore+WHERE+t_min+BETWEEN+57023+AND+57089%0A+++++++++++++++AND+instrument_name+IN+%28%27OMEGACAM%27%2C%27VIRCAM%27%2C%27FORS2%27%2C%27FORS1%27%2C%27HAWKI%27%2C%27MUSE%27%2C%27VIMOS%27%2C%27WFI%27%29+AND+t_exptime%3E%3D100%0A+++++++++++++++AND+s_ra+BETWEEN+147.4522+AND+150.7373%0A+++++++++++++++AND+s_dec+BETWEEN+0.3777+AND+2.6355",
+    "rows": 695,
+    "possible": []
+  },
+  {
+    "year": "2016",
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+18000+obs_id%2Cdp_id%2Cinstrument_name%2Cs_ra%2Cs_dec%2Ct_min%2Ct_max%2Ct_exptime%2C%0A+++++++++++++++dataproduct_type%2Cobs_collection+FROM+ivoa.ObsCore+WHERE+t_min+BETWEEN+57388+AND+57510%0A+++++++++++++++AND+instrument_name+IN+%28%27OMEGACAM%27%2C%27VIRCAM%27%2C%27FORS2%27%2C%27FORS1%27%2C%27HAWKI%27%2C%27MUSE%27%2C%27VIMOS%27%2C%27WFI%27%29+AND+t_exptime%3E%3D100%0A+++++++++++++++AND+s_ra+BETWEEN+148.5232+AND+152.5267%0A+++++++++++++++AND+s_dec+BETWEEN+-0.9767+AND+1.6359",
+    "rows": 0,
+    "possible": []
+  },
+  {
+    "year": "2017",
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+18000+obs_id%2Cdp_id%2Cinstrument_name%2Cs_ra%2Cs_dec%2Ct_min%2Ct_max%2Ct_exptime%2C%0A+++++++++++++++dataproduct_type%2Cobs_collection+FROM+ivoa.ObsCore+WHERE+t_min+BETWEEN+57754+AND+57875%0A+++++++++++++++AND+instrument_name+IN+%28%27OMEGACAM%27%2C%27VIRCAM%27%2C%27FORS2%27%2C%27FORS1%27%2C%27HAWKI%27%2C%27MUSE%27%2C%27VIMOS%27%2C%27WFI%27%29+AND+t_exptime%3E%3D100%0A+++++++++++++++AND+s_ra+BETWEEN+150.3202+AND+154.3355%0A+++++++++++++++AND+s_dec+BETWEEN+-2.3666+AND+0.2946",
+    "error": "HTTP Error 502: Proxy Error"
+  },
+  {
+    "year": "2018",
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+18000+obs_id%2Cdp_id%2Cinstrument_name%2Cs_ra%2Cs_dec%2Ct_min%2Ct_max%2Ct_exptime%2C%0A+++++++++++++++dataproduct_type%2Cobs_collection+FROM+ivoa.ObsCore+WHERE+t_min+BETWEEN+58119+AND+58240%0A+++++++++++++++AND+instrument_name+IN+%28%27OMEGACAM%27%2C%27VIRCAM%27%2C%27FORS2%27%2C%27FORS1%27%2C%27HAWKI%27%2C%27MUSE%27%2C%27VIMOS%27%2C%27WFI%27%29+AND+t_exptime%3E%3D100%0A+++++++++++++++AND+s_ra+BETWEEN+152.1100+AND+156.2019%0A+++++++++++++++AND+s_dec+BETWEEN+-3.7868+AND+-1.0490",
+    "rows": 7,
+    "possible": []
+  },
+  {
+    "year": "2019",
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+18000+obs_id%2Cdp_id%2Cinstrument_name%2Cs_ra%2Cs_dec%2Ct_min%2Ct_max%2Ct_exptime%2C%0A+++++++++++++++dataproduct_type%2Cobs_collection+FROM+ivoa.ObsCore+WHERE+t_min+BETWEEN+58484+AND+58605%0A+++++++++++++++AND+instrument_name+IN+%28%27OMEGACAM%27%2C%27VIRCAM%27%2C%27FORS2%27%2C%27FORS1%27%2C%27HAWKI%27%2C%27MUSE%27%2C%27VIMOS%27%2C%27WFI%27%29+AND+t_exptime%3E%3D100%0A+++++++++++++++AND+s_ra+BETWEEN+153.8939+AND+158.1088%0A+++++++++++++++AND+s_dec+BETWEEN+-5.2342+AND+-2.3914",
+    "rows": 0,
+    "possible": []
+  }
+]
