@@ -1,0 +1,5 @@
+# A test with the whole night omitted
+
+These images and the original measurements have been inspected. To limit position tuning, freeze a separate orbit for each January night using only measurements from the other four nights. Use all eligible visits, including the additional January 21 pair as a separate test. Keep the same photometric cuts and smoothing as the primary stationary sky test. Compare the forecast with all time permutations and a fixed grid of translations at eight-pixel intervals, excluding the central 24 pixels. Use the larger i images.
+
+Separately extract all positive residual peaks above three field scatters on each exposure after subtracting the fitted sky, without passing predicted positions to the peak finder. Compare each nearest peak to its withheld forecast. Require at least two such peaks within 0.6″ for corroboration from individual frames. These peaks can be biased by subtracting the moving source from itself and are unsuitable for filing. Test the same match count at translated forecasts. Report failures and masked predictions.
