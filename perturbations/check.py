@@ -32,7 +32,7 @@ def inverse_square(r):
 
 def integrator(epoch, dt, observer, step):
     start_day = min(-1, int(np.floor(min(dt))) - 1)
-    grid = np.arange(start_day - 1, max(dt) + 2, step)
+    grid = np.arange(start_day - 1, max(0., max(dt)) + 2, step)
     times = Time(epoch + grid, format='mjd', scale='tdb')
     sun = get_body_barycentric('sun', times)
     planets = CubicSpline(grid, np.stack([
