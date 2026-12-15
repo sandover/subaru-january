@@ -8,9 +8,11 @@ Could four labels in the Minor Planet Center’s records describe one small body
 
 ## What the images add
 
-**Two more Subaru exposures on January 21 support the same path.** I checked visits 19706 and 19720 at the positions predicted by the original 17 points. The moving path scores 5.71 local background scatters against 1.67 at the stationary midpoint. None of 120 nearby translated paths ranked as high. Both images extend the sequence on an existing night. I have left them out of the orbit. Five earlier images on January 17 carry blending flags. That night still needs an independent reduction.
+**The [stationary sky fit](MOTION.md) favors motion on January 17.** The true order beat all 119 alternatives and 296 outer offsets. The additional January 21 pair is more sensitive to the choice of controls. Two of 1,573 outer offsets matched or beat it in that test.
 
-Neither January 27 nor November 18, 2014 passed the tests recorded before opening those images. November puts pressure on two specific predictions. A wider search still needs to account for the range of plausible orbits.
+In the original template test, two more January 21 exposures support the path. I checked visits 19706 and 19720 at the positions predicted by the original 17 points. The moving path scores 5.71 local background scatters against 1.67 at the stationary midpoint. None of 120 nearby translated paths ranked as high. Both images extend the sequence on an existing night. I have left them out of the orbit. Five earlier images on January 17 carry blending flags. That night still needs an independent reduction.
+
+Neither January 27 nor November 18, 2014 passed the tests recorded before opening those images. November puts pressure on two specific predictions. The [wider orbit search](OTHER-DATES.md) also found no return in those November fields or on two April 2016 dates. Most November predictions fall outside the measured patches.
 
 [Subaru images and controls](IMAGES.md) · [How the search selected this trail](pairs/README.md) · [Earlier reports](pairs/prior/README.md) · [Chance matches](pairs/false-links/README.md)
 

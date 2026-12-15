@@ -1,6 +1,6 @@
 # Does the light move with the predicted object?
 
-**The strongest new evidence comes from January 21.** Visits 19706 and 19720 span 37 minutes. Both have positive residual light. Their joint score drops from 5.71 to 1.67 at a fixed midpoint and to −0.27 with the times swapped. No comparable offset out of 120 scored as high. The more permissive mask gives 5.81. Two other measurements that night helped fit the path. These are conditional checks on an existing night, with no new positions added to the fit.
+**The [stationary sky test](MOTION.md) supports motion on January 17 and weakens the case for the extra January 21 pair alone.** The earlier template comparison follows. Visits 19706 and 19720 span 37 minutes. Both have positive residual light. Their joint score drops from 5.71 to 1.67 at a fixed midpoint and to −0.27 with the times swapped. No comparable offset out of 120 scored as high. The more permissive mask gives 5.81. Two other measurements that night helped fit the path. These are conditional checks on an existing night, with no new positions added to the fit.
 
 ![Individual Subaru residuals with circles centered on predictions](images.png)
 
@@ -19,7 +19,7 @@
 
 The [plan](PLAN.md) specified three planetary trajectories and a two-filter test on November 18, 2014. Ten g and ten Y exposures cover the field. Two trajectories score 0.59 and −0.17 jointly. Only one g image is usable for the other trajectory. The best fixed midpoint scores 2.18. Of 246 translations valid for all three paths, 152 tied or beat the strongest available moving score. [Per-frame, alternating halves and controls](november.json)
 
-The estimated five-scatter g depths of 27.25 and 27.51 are deeper than the reported January g median of 25.95. A steady point source at either exact prediction should have been easier to see under this model. The depth assumes a 0.7″ Gaussian image. Seeing, trailing, brightness variation and orbit uncertainty matter. We cannot exclude the whole orbit family or claim a new date. Six April 2016 narrowband visits reached by the wider solar grid still need a calibrated search.
+The estimated five-scatter g depths of 27.25 and 27.51 are deeper than the reported January g median of 25.95. A steady point source at either exact prediction should have been easier to see under this model. The depth assumes a 0.7″ Gaussian image. Seeing, trailing, brightness variation and orbit uncertainty matter. We cannot exclude the whole orbit family or claim a new date. The [wider grid](OTHER-DATES.md) reached two distinct narrowband visits in April 2016. Neither date supplies a recovery.
 
 ## How to repeat it
 
